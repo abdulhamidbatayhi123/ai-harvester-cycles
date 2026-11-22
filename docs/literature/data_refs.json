@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-22",
+ "fetched": "2026-11-23",
  "source": "api.datacite.org/dois/<doi>",
  "records": {
   "Bezrukov2023Data": {
@@ -74,8 +74,7 @@
    "version": "v1.0.4",
    "rights": [
     "mit"
-   ],
-   "source": "Zenodo draft API (not yet published)"
+   ]
   }
  }
 }
