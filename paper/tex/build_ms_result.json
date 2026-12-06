@@ -23,14 +23,14 @@
   "G3_si.tex_em_dashes": 0,
   "G4_n_phrases": 44,
   "G5_words": {
-   "abstract": 142,
-   "main_text": 5957,
+   "abstract": 166,
+   "main_text": 5953,
    "methods": 2832,
    "si": 2809
   },
   "G5_targets": {
-   "abstract": "<= 147 (cap 150)",
-   "pages": "< 35 (main.pdf)"
+   "abstract": "<= 245 (cap 250)",
+   "pages": "reported only"
   },
   "G5_flags": [],
   "G6_n_figures": 6,

@@ -1,12 +1,14 @@
 % Paper 4 manuscript. Built and checked by paper/tex/build_ms.py (gates G1-G8). Every number in the text is
 % \V{key}{value} bound to a results file or a frozen document in paper/tex/bindings.json.
 % Protocol: PREREG_P4_draft.md, frozen at tag prereg-p4-freeze (section numbers in comments refer to it).
-% Target journal: AIChE Journal (Separations); AMA references written by build_ms.py from refs_master.json.
-% AIChE Journal submission layout (author guidelines read 2026-11-11): 12 pt, double spaced, 1 inch margins.
-\documentclass[12pt]{article}
-\usepackage[letterpaper,margin=1in]{geometry}
+% Target journal: Applied Thermal Engineering (Elsevier; chosen 2026-12-06 after the AIChE J. desk decision of
+% 2026-12-01, AIC-26-02046). Elsevier elsarticle class, review layout (12 pt, double spaced, line numbers); numbered
+% references written by build_ms.py from refs_master.json.
+\documentclass[preprint,12pt]{elsarticle}
+\usepackage[a4paper,margin=1in]{geometry}
 \usepackage{setspace}
 \doublespacing
+\usepackage{lineno}
 \usepackage{fontspec}   % XeTeX (tectonic): Latin Modern OpenType, covers the Unicode in the reference strings
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -14,6 +16,7 @@
 \usepackage{array}
 \usepackage{textcomp}
 \usepackage{caption}
+\usepackage{xurl}
 \usepackage[hidelinks]{hyperref}
 \input{ms_macros.tex}
 \newcommand{\kpp}{k''}
@@ -21,14 +24,10 @@
 \newcommand{\RHb}{\mathrm{RH}_{\mathrm{bed}}}
 \newcommand{\RHh}{\mathrm{RH}_{50}}
 \setlength{\emergencystretch}{1.5em}
-
-\title{No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test}
-\author{Abdulhamid Batayhi$^{a}$ and Hasan Cankurt$^{b,*}$\\[4pt]
-\normalsize $^{a}$Department of Mechatronics Engineering, Faculty of Mechanical Engineering,\\ \normalsize Yildiz
-Technical University, \ID{34220} Istanbul, T\"urkiye\\[2pt] \normalsize $^{b}$Department of Food Engineering, Faculty
-of Chemical and Metallurgical Engineering,\\ \normalsize Yildiz Technical University, \ID{34220} Istanbul,
-T\"urkiye\\[2pt] \normalsize $^{*}$Corresponding author. E-mail: hasan.cankurt@yildiz.edu.tr (H.C.);\\ \normalsize abdulhamid.batayhi@std.yildiz.edu.tr (A.B.)}
-\date{}
+\journal{Applied Thermal Engineering}
+% title-page footer without the build date (the default footer overran the line by 2.6 pt)
+\makeatletter\def\ps@pprintTitle{\let\@oddhead\@empty\let\@evenhead\@empty
+  \def\@oddfoot{\footnotesize\itshape Manuscript submitted to \@journal\hfill}\let\@evenfoot\@oddfoot}\makeatother
 
 % float placement: let a figure share a page with text instead of standing alone on a float page
 \renewcommand{\topfraction}{\ID{0.9}}\renewcommand{\bottomfraction}{\ID{0.8}}
@@ -37,10 +36,23 @@ T\"urkiye\\[2pt] \normalsize $^{*}$Corresponding author. E-mail: hasan.cankurt@y
 \makeatletter\let\p@oldbib\thebibliography
 \renewcommand\thebibliography[1]{\p@oldbib{#1}\setlength{\itemsep}{\z@}\setlength{\parsep}{\z@}}\makeatother
 \begin{document}
-\maketitle
+
+\begin{frontmatter}
+
+\title{No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test}
+
+\author[a]{Abdulhamid Batayhi}
+\ead{abdulhamid.batayhi@std.yildiz.edu.tr}
+\author[b]{Hasan Cankurt\corref{cor1}}
+\ead{hasan.cankurt@yildiz.edu.tr}
+\cortext[cor1]{Corresponding author.}
+\affiliation[a]{organization={Department of Mechatronics Engineering, Faculty of Mechanical Engineering, Yildiz Technical University},
+  city={Istanbul}, postcode={\ID{34220}}, country={T\"urkiye}}
+\affiliation[b]{organization={Department of Food Engineering, Faculty of Chemical and Metallurgical Engineering, Yildiz Technical University},
+  city={Istanbul}, postcode={\ID{34220}}, country={T\"urkiye}}
 
 \begin{abstract}
-Uptake rate sets how often a water harvester or heat pump cycles, yet sorbents are screened on isotherms. A common
+Uptake rate sets how often a water harvester or adsorption heat pump cycles, yet sorbents are screened on isotherms. A common
 uptake model pairs an isotherm-based driving force with one rate constant for all materials. In a pre-registered
 re-analysis of published data on seven metal--organic frameworks and a silica gel, each held out in turn, a rate
 constant predicted from half-loading humidity beat the shared constant for \V{abs_beats}{0} of \V{abs_folds}{8}
@@ -48,12 +60,18 @@ sorbents under both dry-mass definitions: no predictive skill from this descript
 error level. A learned gray-box correction, the planned primary test, failed synthetic validation and was not tested.
 On unseen sorbents the shared model mispredicted the time to \V{abs_63}{63}\,\% of a step's change by a median
 \V{abs_t63}{17}\,\%; even each sorbent's own rate constant and end points lowered the model's trajectory error by
-only a median \V{abs_joint}{26}\,\% (exploratory).
+only a median \V{abs_joint}{26}\,\% (exploratory). For cycle design and sorbent screening, the rate constant of a
+new sorbent should therefore be measured rather than inferred from its isotherm.
 \end{abstract}
 
-\noindent\textbf{Topical heading:} Separations: Materials, Devices and Processes\\
-\textbf{Keywords:} water sorption kinetics; metal--organic frameworks; linear driving force; held-out validation;
-pre-registration
+\begin{keyword}
+water sorption kinetics \sep metal--organic frameworks \sep linear driving force \sep adsorption heat pump \sep
+atmospheric water harvesting \sep pre-registration
+\end{keyword}
+
+\end{frontmatter}
+
+\linenumbers
 
 \section{Introduction}
 
@@ -261,7 +279,7 @@ the held-out sorbent's own data; it is not a competitor but measures what any si
 The learned gray-box model L1 multiplied B0's rate, keeping it zero at equilibrium, by a bounded positive factor,
 $\exp(\C{2}\tanh g_\theta(z))$, with $g_\theta$ a small network taking local isotherm features and the driving force.
 A black-box alternative, L2, a neural ordinary differential equation without physical constraints, was dropped during
-its harness. Both are described in full with their harness records in the Supporting Information (Note~\snote{1}).
+its harness. Both are described in full with their harness records in the Supplementary Material (Note~\snote{1}).
 
 \subsection{Metric and noise floor}\label{sec:metric}
 
@@ -322,7 +340,7 @@ world, each answering one question:
 \item form error (C3, the world that judged L1 in its last round): when all sorbents share a rate law of a
   different form, does B2 appear to win?
 \end{itemize}
-Its pass criteria are given in the Supporting Information (Note~S\ID{2}).
+Its pass criteria are given in the Supplementary Material (Note~S\ID{2}).
 
 \subsection{Descriptive, secondary and exploratory analyses}
 
@@ -673,10 +691,10 @@ the freeze is recorded in the project's public version history, not with a third
 on that history. With eight sorbents only strong rank correlations between a sorbent's rate constant and its
 descriptor could be detected, and only one descriptor in one functional form was tested.
 
-\section{Data Availability and Reproducibility Statement}
+\section{Reproducibility}
 
 The numerical data of Figures~\ref{fig:data}--\ref{fig:results}, of Supporting Figure~S\ID{1} and of the graphical
-abstract are tabulated in the Supporting Information, one CSV file per figure in \texttt{figure\_data.zip}, whose
+abstract are tabulated in the Supplementary Material, one CSV file per figure in \texttt{figure\_data.zip}, whose
 contents and format are listed in Supporting Note~S\ID{5}; each file is written by the figure's own script from the
 plotted data, so it holds exactly what is drawn. Figure~\ref{fig:workflow} is a schematic without numerical data. The
 tables are generated from the results files. The measurement data are those of Bezrukov et
@@ -721,27 +739,32 @@ isotherms measured on the same samples and under the same conditions as the kine
 across materials, is the test these results point to.
 
 
-\section*{Author Contributions}
+\section*{CRediT authorship contribution statement}
 
-A.B.: conceptualization, methodology, software, formal analysis, data curation, visualization, writing (original draft,
-review and editing). H.C.: supervision. Both authors read and approved the final manuscript.
+\textbf{Abdulhamid Batayhi:} Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization,
+Writing -- original draft, Writing -- review \& editing. \textbf{Hasan Cankurt:} Supervision. Both authors read and
+approved the final manuscript.
 
-\section*{Acknowledgments}
+\section*{Declaration of competing interest}
+
+The authors declare that they have no known competing financial interests or personal relationships that could have
+appeared to influence the work reported in this paper.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+
+During the preparation of this work the first author used a generative AI assistant (Claude, Anthropic; models Claude
+Opus~\ID{5} and~\ID{5.5}, through Claude Code) as a tool to assist with drafting and language editing, with writing and
+checking code, with checking bibliographic records, and with critical reviews of the protocol, the analysis and the
+manuscript. The first author designed the study, made every scientific decision and reviewed and edited all content,
+and checked the AI-assisted text, code and references against the data, the code outputs and the original sources;
+both authors take full responsibility for the content of the published article.
+
+\section*{Acknowledgements}
 
 The authors thank Bezrukov et al.\ for depositing their complete measurement archive under an open license. This work
-received no specific grant. During the preparation of this work the first author used a generative AI assistant (Claude,
-Anthropic; models Claude Opus~\ID{5} and~\ID{5.5}, through Claude Code) as a tool to assist with drafting and language
-editing, with writing and checking code, with checking bibliographic records, and with critical reviews of the
-protocol, the analysis and the manuscript. The first author designed the study, made
-every scientific decision and reviewed and edited all content; both authors take full responsibility for the content
-of the published article. The first author checked the AI-assisted text, code and references against the data, the code outputs
-and the original sources.
+received no specific grant from funding agencies in the public, commercial, or not-for-profit sectors.
 
-\section*{Conflict of Interest Statement}
-
-There are no conflicts to declare.
-
-\section*{Data Availability Statement}
+\section*{Data availability}
 
 The measurement data are those of Bezrukov et al., openly available at their source under a CC~BY~\ID{4.0} license
 (Zenodo, doi:\ID{10.5281/zenodo.6631711})~\cite{Bezrukov2023Data}. The code, the frozen pre-registration with its
@@ -751,9 +774,9 @@ and archived at Zenodo (version~\ID{1.0.4}, doi:\ID{10.5281/zenodo.24448988})~\c
 license for the
 code.
 
-\section*{Supporting Information}
+\section*{Appendix A. Supplementary data}
 
-Supporting Information: the learned models and their full harness record (Note~S\ID{1}, Table~S\ID{1}); the harness
+Supplementary data to this article: the learned models and their full harness record (Note~S\ID{1}, Table~S\ID{1}); the harness
 of the isotherm-predicted rate constant (Note~S\ID{2}, Table~S\ID{2}); whole families held out (Note~S\ID{3},
 Table~S\ID{3}); strata, secondary metrics and exploratory checks (Note~S\ID{4}, Table~S\ID{4}, Figure~S\ID{1}); the
 numerical data of every figure (Note~S\ID{5} and \texttt{figure\_data.zip}).

@@ -26,9 +26,9 @@ Gates
       joined onto a comment line); em dashes in main.tex (--- or U+2014) <= 5 (si.tex reported).
       Every SI table, figure and Supporting Note number printed in si.pdf equals the one in si.aux.
   G4  no banned phrase of paper/tex/terminology.md (table "Banned phrases") in main.tex or si.tex.
-  G5  word counts: abstract <= 147 (fails; AIChE Journal's cap is 150); main text (Introduction + Results + Discussion) target 4,500-5,500 and
+  G5  word counts: abstract <= 245 (fails; Applied Thermal Engineering's cap is 250); main text (Introduction + Results + Discussion) target 4,500-5,500 and
       Methods target about 2,500 (reported, flagged when outside).
-  G5b main.pdf must have fewer than 35 pages (AIChE Journal's limit; fails).
+  G5b page count of main.pdf (reported; no limit at Applied Thermal Engineering).
   G6  every \\includegraphics points into figures/out/, the file exists, and its .prov.json is clean
       (git_dirty_files empty) with script, style module and inputs unchanged since the build (LF-normalised sha256).
   G7  lists every \\pending{name}{...} block; with --final any pending block fails.
@@ -460,9 +460,9 @@ def section_text(body, start_pat, end_pat):
 def gate_words(texts, fails, report):
     body = strip_comments(body_of(texts["main.tex"]))
     abst = section_text(body, re.escape(BS + "begin{abstract}"), re.escape(BS + "end{abstract}"))
-    # AIChE J. order (2026-11-12): Introduction, Methods, Results, Discussion, Conclusions, then the back matter
+    # Order: Introduction, Methods, Results, Discussion, Conclusions, then the Elsevier back matter (CRediT first)
     intro = section_text(body, re.escape(BS) + r"section\*?\{Introduction\}", re.escape(BS) + r"section\*?\{Methods\}") or ""
-    rest = section_text(body, re.escape(BS) + r"section\*?\{Results\}", re.escape(BS) + r"section\*\{Author Contributions\}") or ""
+    rest = section_text(body, re.escape(BS) + r"section\*?\{Results\}", re.escape(BS) + r"section\*\{CRediT authorship contribution statement\}") or ""
     main = intro + rest
     meth = section_text(body, re.escape(BS) + r"section\*?\{Methods\}", re.escape(BS) + r"section\*?\{Results\}")
     if abst is None or main is None or meth is None:
@@ -473,12 +473,11 @@ def gate_words(texts, fails, report):
     si_body = strip_comments(body_of(texts["si.tex"]))
     w["si"] = rendered_words(si_body)
     report["G5_words"] = w
-    # AIChE Journal (author guidelines read 2026-11-11): abstract at most 150 words, kept a few words under the cap
-    # because submission systems count differently (PAPER_WORKFLOW_LESSONS 1b.4); length is a page limit, checked on
-    # the compiled PDF in compile_doc (below 35 pages with figures inline)
-    report["G5_targets"] = {"abstract": "<= 147 (cap 150)", "pages": "< 35 (main.pdf)"}
-    if w["abstract"] > 147:
-        fails.append(f"G5: abstract {w['abstract']} words > 147 (AIChE J. cap 150, with margin)")
+    # Applied Thermal Engineering (Elsevier guide for authors): abstract at most 250 words, kept a few words under the
+    # cap because submission systems count differently (PAPER_WORKFLOW_LESSONS 1b.4); no page limit for research papers
+    report["G5_targets"] = {"abstract": "<= 245 (cap 250)", "pages": "reported only"}
+    if w["abstract"] > 245:
+        fails.append(f"G5: abstract {w['abstract']} words > 245 (Appl. Therm. Eng. cap 250, with margin)")
     report["G5_flags"] = []
 
 
@@ -602,10 +601,9 @@ def compile_doc(doc, fails):
                         tiny.append(f"p{i + 1} {s['size']:.1f}pt '{s['text'].strip()[:20]}'")
     if tiny:
         fails.append(f"G2c {doc}: {len(tiny)} text span(s) below 5 pt at print size: " + " | ".join(tiny[:8]))
-    # G5b: AIChE J. research articles stay below 35 pages (12 pt, double spaced, figures inline)
+    # G5b: page count, reported
     n_pages = fitz.open(os.path.join(HERE, doc[:-4] + ".pdf")).page_count
-    if doc == "main.tex" and n_pages >= 35:
-        fails.append(f"G5b main.tex: {n_pages} pages, AIChE J. limit is below 35")
+    # (the AIChE J. 35-page rule no longer applies; Applied Thermal Engineering sets no page limit)
     print(f"G5b {doc}: {n_pages} pages")
     return not (over or undef or tiny)
 
