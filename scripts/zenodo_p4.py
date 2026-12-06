@@ -31,7 +31,7 @@ TITLE = ("Code, results and pre-registration for: No detectable prediction of wa
          "from isotherm step position: a pre-registered held-out test")
 DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-harvester-cycles for the manuscript "
         "\"No detectable prediction of water-sorption rate constants from isotherm step position: a "
-        "pre-registered held-out test\" (submitted to AIChE Journal). It contains the pre-registration frozen at git tag "
+        "pre-registered held-out test\" (submitted to Applied Thermal Engineering). It contains the pre-registration frozen at git tag "
         "prereg-p4-freeze with its manifest (SHA-256 of the protocol, code and derived data) and its corrections "
         "history, the analysis package (data handling, dry-mass rules, physics models, learned models, confirmatory "
         "runner, decision rule and verdict) with unit tests, the synthetic harnesses and their full records, the "
@@ -43,7 +43,7 @@ DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-harvest
         "to new commit hashes.</p>")
 
 
-VERSION = "v1.0.4"   # v1.0.0 = record 24148229 (2026-11-12); v1.0.1 = 24243541 (2026-11-15); v1.0.2 = 24260908 (2026-11-16); v1.0.3 = 24275720, final-lens review (2026-11-16); v1.0.4 = supervisor added as corresponding author (2026-11-22)
+VERSION = "v1.1.0"   # v1.1.0 = retarget to Applied Thermal Engineering after the AIChE J. desk decision (2026-12-06); v1.0.0 = record 24148229 (2026-11-12); v1.0.1 = 24243541 (2026-11-15); v1.0.2 = 24260908 (2026-11-16); v1.0.3 = 24275720, final-lens review (2026-11-16); v1.0.4 = supervisor added as corresponding author (2026-11-22)
 KEYWORDS = ["metal-organic frameworks", "water sorption kinetics", "linear driving force", "dynamic vapour sorption",
             "atmospheric water harvesting", "held-out validation", "pre-registration", "grey-box machine learning"]
 
