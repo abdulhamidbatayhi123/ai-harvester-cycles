@@ -11,13 +11,13 @@ authors:
       Department of Mechatronics Engineering, Faculty of Mechanical Engineering, Yildiz Technical University,
       Istanbul, Türkiye
 repository-code: "https://github.com/abdulhamidbatayhi123/ai-harvester-cycles"
-version: v1.0.4
-doi: 10.5281/zenodo.24448988
-date-released: "2026-11-23"
+version: v1.1.0
+doi: 10.5281/zenodo.25105423
+date-released: "2026-12-11"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24448988
-    description: Archived release v1.0.4 (Zenodo)
+    value: 10.5281/zenodo.25105423
+    description: Archived release v1.1.0 (Zenodo)
   - type: doi
     value: 10.5281/zenodo.24148228
     description: Concept DOI, all versions (Zenodo)

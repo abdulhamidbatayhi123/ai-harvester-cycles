@@ -17,7 +17,7 @@
   atmospheric water harvesting; pre-registration
 - Highlights: highlights.txt / highlights.pdf (5 bullets, each at most 85 characters, checked by package_ate.py)
 - Graphical abstract: graphical_abstract.tif (optional at Elsevier journals)
-- Data availability: https://github.com/abdulhamidbatayhi123/ai-harvester-cycles, archived at Zenodo (new version at
-  submission); measurement data of Bezrukov et al. at Zenodo (doi:10.5281/zenodo.6631711, CC BY 4.0)
+- Data availability: https://github.com/abdulhamidbatayhi123/ai-harvester-cycles, archived at Zenodo (version 1.1.0,
+  doi:10.5281/zenodo.25105423); measurement data of Bezrukov et al. at Zenodo (doi:10.5281/zenodo.6631711, CC BY 4.0)
 - Open access: not funded (no TÜBİTAK agreement with Elsevier); choose the subscription route, which is free.
 - Suggested reviewers: entered on the submission form.
