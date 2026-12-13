@@ -7,8 +7,7 @@
   2018 (OpenAlex count, 22 of 249).
 - Author (sole author and corresponding author, user decision 2026-12-13): Abdulhamid Batayhi (ORCID
   0009-0007-0374-6755; Department of Mechatronics Engineering, Faculty of Mechanical Engineering, Yildiz Technical
-  University, 34220 Istanbul, Türkiye; abdulhamid.batayhi@std.yildiz.edu.tr). The author submits from the author's own account. Earlier
-  drafts listed the supervisor Hasan Cankurt for the AIChE J. OA fund; removed because no OA fund applies here.
+  University, 34220 Istanbul, Türkiye; abdulhamid.batayhi@std.yildiz.edu.tr). The author submits from the author's own account.
 - CRediT: Batayhi: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing -
   original draft, Writing - review & editing.
 - Article type: Research Paper (full-length article)
