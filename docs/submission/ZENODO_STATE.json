@@ -67,5 +67,11 @@
   },
   "published": "2026-12-11 23:59:54"
  },
- "doi": "10.5281/zenodo.25151961"
+ "doi": "10.5281/zenodo.25151961",
+ "file": {
+  "name": "ai-harvester-cycles-v1.1.1.zip",
+  "md5": "dc202eb99fcfd75e653635e16e2d44c5",
+  "bytes": 10950617
+ },
+ "published": "2026-12-13 14:18:02"
 }
