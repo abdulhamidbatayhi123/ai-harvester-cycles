@@ -221,14 +221,6 @@
    "doc": "PREREG_P4_draft.md",
    "contains": "AR(1) measurement noise, σ = 0.01 wt%, φ = 0.9."
   },
-  "eps_thr": {
-   "doc": "PREREG_P4_draft.md",
-   "contains": "(median RH of that tenth) is at least 0.2·w₃₀"
-  },
-  "eps_rh": {
-   "doc": "PREREG_P4_draft.md",
-   "contains": "z holds: w normalised by the isotherm's uptake at 30 % RH"
-  },
   "si_w30": {
    "doc": "PREREG_P4_draft.md",
    "contains": "z holds: w normalised by the isotherm's uptake at 30 % RH"
@@ -641,10 +633,6 @@
    "doc": "PREREG_P4_draft.md",
    "contains": "The relative error in time-to-63 % per segment."
   },
-  "res_t63pct2": {
-   "doc": "PREREG_P4_draft.md",
-   "contains": "The relative error in time-to-63 % per segment."
-  },
   "res_t63": {
    "expr": "round(100 * CS['exploratory_and_secondary']['secondary_R2']['t63_B0'])",
    "fmt": "d"
@@ -780,10 +768,6 @@
   "pan_n": {
    "expr": "CS['R2']['per_pan']['n_pans']",
    "fmt": "d"
-  },
-  "marg5": {
-   "doc": "PREREG_P4_draft.md",
-   "contains": "is at least 10 % (practical significance)"
   },
   "dis2_n": {
    "expr": "CS['R2']['loso_folds']",
@@ -985,10 +969,6 @@
    "doc": "PREREG_P4_draft.md",
    "contains": "At 60 °C they do not: 0.42 and 0.30"
   },
-  "dis_m10": {
-   "doc": "PREREG_P4_draft.md",
-   "contains": "is at least 10 % (practical significance)"
-  },
   "si2_sig": {
    "doc": "PREREG_P4_draft.md",
    "contains": "σ = 0.01 wt%, φ = 0.9"
@@ -996,10 +976,6 @@
   "si2_phi": {
    "doc": "PREREG_P4_draft.md",
    "contains": "σ = 0.01 wt%, φ = 0.9"
-  },
-  "abs_joint": {
-   "expr": "round(100 * CS['exploratory_and_secondary']['joint_R2']['rel_reduction_median'])",
-   "fmt": "d"
   },
   "flow": {
    "doc": "PREREG_P4_draft.md",
@@ -1045,9 +1021,17 @@
    "expr": "round(100 * RV['t63_B0']['median_over_folds_abs'])",
    "fmt": "d"
   },
-  "t63c": {
+  "t63_fig": {
    "doc": "PREREG_P4_draft.md",
-   "contains": "The relative error in time-to-63 % per segment."
+   "contains": "time-to-63 % in P is 1.1 min, so this keeps at least 11 points inside every time constant."
+  },
+  "con_n": {
+   "expr": "CS['R2']['loso_folds']",
+   "fmt": "d"
+  },
+  "rh50_ref2": {
+   "doc": "PREREG_P4_draft.md",
+   "contains": "which the adsorption branch reaches half its uptake at 30 % RH."
   }
  }
 }

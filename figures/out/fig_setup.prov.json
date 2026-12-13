@@ -1,0 +1,19 @@
+{
+ "figure": "fig_setup",
+ "size_mm": [
+  183.0,
+  62.0
+ ],
+ "font_pt": [
+  6.0,
+  8.0
+ ],
+ "made": "2026-12-13 14:49:33",
+ "hash": "sha256, text files LF-normalised",
+ "style": "p4/figstyle.py",
+ "style_sha256": "d7b803bd940ac3114056b18911a37d501750e0adc343099d2404b56fab31e569",
+ "script": "figures/fig_setup.py",
+ "script_sha256": "41fbd5465409f839a44a4164cea0773147115ce765ed7cc6c65e534346bd29dd",
+ "inputs": {},
+ "git_dirty_files": []
+}

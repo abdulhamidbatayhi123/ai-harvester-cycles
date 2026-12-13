@@ -94,6 +94,10 @@
   "Abdi2023Parameter": "B",
   "Sharma2022Hybrid": "B",
   "Rajulapati2022Integration": "B",
+  "Aristov2008New": "C",
+  "Glaznev2010Effect": "C",
+  "Aristov2013Challenging": "C",
+  "Sapienza2014Dynamic": "C",
   "Bezrukov2023Data": "A",
   "Batayhi2026Archive": "A"
  },
@@ -116,7 +120,11 @@
   "Santana2023Efficient": "status C: read the paper before citing a specific claim",
   "Nadeau2003Inference": "status C: read the paper before citing a specific claim",
   "Chambers2013Registered": "status C: read the paper before citing a specific claim",
-  "Wang2020Machine": "status C: read the paper before citing a specific claim"
+  "Wang2020Machine": "status C: read the paper before citing a specific claim",
+  "Aristov2008New": "status C: read the paper before citing a specific claim",
+  "Glaznev2010Effect": "status C: read the paper before citing a specific claim",
+  "Aristov2013Challenging": "status C: read the paper before citing a specific claim",
+  "Sapienza2014Dynamic": "status C: read the paper before citing a specific claim"
  },
  "entries": {
   "Bezrukov2023Regeneration": "Bezrukov AA, O’Hearn DJ, Gascón-Pérez V, Darwish S, Kumar A, Sanda S, Kumar N, Francis K, Zaworotko MJ. Metal–organic frameworks as regeneration optimized sorbents for atmospheric water harvesting. \\textit{Cell Reports Physical Science}. 2023;4(2):101252. doi:10.1016/j.xcrp.2023.101252",
@@ -212,7 +220,11 @@
   "Abdi2023Parameter": "Abdi K, Celse B, McAuley KB. Parameter estimation and prediction uncertainties for multi-response kinetic models with uncertain inputs. \\textit{AIChE Journal}. 2023;69(6):e18058. doi:10.1002/aic.18058",
   "Sharma2022Hybrid": "Sharma N, Liu YA. A hybrid science-guided machine learning approach for modeling chemical processes: A review. \\textit{AIChE Journal}. 2022;68(5):e17609. doi:10.1002/aic.17609",
   "Rajulapati2022Integration": "Rajulapati L, Chinta S, Shyamala B, Rengaswamy R. Integration of machine learning and first principles models. \\textit{AIChE Journal}. 2022;68(6):e17715. doi:10.1002/aic.17715",
+  "Aristov2008New": "Aristov YI, Dawoud B, Glaznev IS, Elyas A. A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: Experiment. \\textit{International Journal of Heat and Mass Transfer}. 2008;51(19-20):4966--4972. doi:10.1016/j.ijheatmasstransfer.2007.10.042",
+  "Glaznev2010Effect": "Glaznev IS, Aristov YI. The effect of cycle boundary conditions and adsorbent grain size on the water sorption dynamics in adsorption chillers. \\textit{International Journal of Heat and Mass Transfer}. 2010;53(9-10):1893--1898. doi:10.1016/j.ijheatmasstransfer.2009.12.069",
+  "Aristov2013Challenging": "Aristov YI. Challenging offers of material science for adsorption heat transformation: A review. \\textit{Applied Thermal Engineering}. 2013;50(2):1610--1618. doi:10.1016/j.applthermaleng.2011.09.003",
+  "Sapienza2014Dynamic": "Sapienza A, Santamaria S, Frazzica A, Freni A, Aristov YI. Dynamic study of adsorbers by a new gravimetric version of the Large Temperature Jump method. \\textit{Applied Energy}. 2014;113:1244--1251. doi:10.1016/j.apenergy.2013.09.005",
   "Bezrukov2023Data": "Bezrukov AA, O’Hearn DJ, Gascón-Pérez V, Darwish S, Kumar A, Sanda S, Kumar N, Francis K, Zaworotko MJ. Metal–organic frameworks as regeneration optimized sorbents for atmospheric water harvesting. Zenodo; 2023. doi:10.5281/zenodo.6631711",
-  "Batayhi2026Archive": "Batayhi A. Code, results and pre-registration for: No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test. Version 1.1.1. Zenodo; 2026. doi:10.5281/zenodo.25151961"
+  "Batayhi2026Archive": "Batayhi A. Code, results and pre-registration for: Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters. Version 1.2.0. Zenodo; 2026. doi:10.5281/zenodo.25153128"
  }
 }

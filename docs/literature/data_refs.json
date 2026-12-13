@@ -60,7 +60,7 @@
    ]
   },
   "Batayhi2026Archive": {
-   "doi": "10.5281/zenodo.25151961",
+   "doi": "10.5281/zenodo.25153128",
    "creators": [
     {
      "family": "Batayhi",
@@ -68,13 +68,14 @@
      "name": "Batayhi, Abdulhamid"
     }
    ],
-   "title": "Code, results and pre-registration for: No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test",
+   "title": "Code, results and pre-registration for: Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters",
    "publisher": "Zenodo",
    "year": 2026,
-   "version": "v1.1.1",
+   "version": "v1.2.0",
    "rights": [
     "mit"
-   ]
+   ],
+   "source": "Zenodo draft API (not yet published)"
   }
  }
 }

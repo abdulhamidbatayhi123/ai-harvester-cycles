@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  Code, results and pre-registration for: No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test
+  Code, results and pre-registration for: Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters
 message: If you use this software or its results, please cite the archived release.
 type: software
 authors:
@@ -11,13 +11,13 @@ authors:
       Department of Mechatronics Engineering, Faculty of Mechanical Engineering, Yildiz Technical University,
       Istanbul, Türkiye
 repository-code: "https://github.com/abdulhamidbatayhi123/ai-harvester-cycles"
-version: v1.1.1
-doi: 10.5281/zenodo.25151961
+version: v1.2.0
+doi: 10.5281/zenodo.25153128
 date-released: "2026-12-13"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25151961
-    description: Archived release v1.1.1 (Zenodo)
+    value: 10.5281/zenodo.25153128
+    description: Archived release v1.2.0 (Zenodo)
   - type: doi
     value: 10.5281/zenodo.24148228
     description: Concept DOI, all versions (Zenodo)

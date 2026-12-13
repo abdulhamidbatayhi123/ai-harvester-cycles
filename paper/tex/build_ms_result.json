@@ -13,27 +13,27 @@
   ],
   "G1_main.tex_unbound": 0,
   "G1_si.tex_unbound": 0,
-  "G1_n_uses": 309,
-  "G1_n_keys": 257,
-  "G2_main.tex_n_refs": 49,
+  "G1_n_uses": 301,
+  "G1_n_keys": 253,
+  "G2_main.tex_n_refs": 60,
   "G2_si.tex_n_refs": 0,
   "G2_si_notes": 5,
-  "G2_si_figures": 1,
+  "G2_si_figures": 0,
   "G3_main.tex_em_dashes": 0,
   "G3_si.tex_em_dashes": 0,
   "G4_n_phrases": 44,
   "G5_words": {
-   "abstract": 166,
-   "main_text": 5953,
-   "methods": 2832,
-   "si": 2809
+   "abstract": 232,
+   "main_text": 4635,
+   "methods": 2690,
+   "si": 2769
   },
   "G5_targets": {
    "abstract": "<= 245 (cap 250)",
    "pages": "reported only"
   },
   "G5_flags": [],
-  "G6_n_figures": 6,
+  "G6_n_figures": 7,
   "G7_pending": [],
   "G2_si_tables": 4
  },
@@ -67,115 +67,31 @@
    "ok": true
   },
   {
-   "key": "abs_joint",
+   "key": "rh50_ref",
    "doc": "main.tex",
-   "text": "26",
-   "source": "26",
+   "text": "30",
+   "source": "PREREG_P4_draft.md: which the adsorption branch reaches half its uptake at 30 % RH.",
    "ok": true
   },
   {
-   "key": "res_beats_r2",
+   "key": "rh50_ref2",
    "doc": "main.tex",
-   "text": "0",
-   "source": "0",
+   "text": "30",
+   "source": "PREREG_P4_draft.md: which the adsorption branch reaches half its uptake at 30 % RH.",
    "ok": true
   },
   {
-   "key": "res_beats_r2",
+   "key": "t63",
    "doc": "main.tex",
-   "text": "0",
-   "source": "0",
+   "text": "63",
+   "source": "PREREG_P4_draft.md: time-to-63 % in P is 1.1 min, so this keeps at least 11 points inside every time constant.",
    "ok": true
   },
   {
-   "key": "res_beats_r2",
+   "key": "t63_fig",
    "doc": "main.tex",
-   "text": "0",
-   "source": "0",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_folds",
-   "doc": "main.tex",
-   "text": "8",
-   "source": "8",
-   "ok": true
-  },
-  {
-   "key": "res_ownk_med",
-   "doc": "main.tex",
-   "text": "15",
-   "source": "15",
-   "ok": true
-  },
-  {
-   "key": "res_ownk_med",
-   "doc": "main.tex",
-   "text": "15",
-   "source": "15",
-   "ok": true
-  },
-  {
-   "key": "res_ownk_med",
-   "doc": "main.tex",
-   "text": "15",
-   "source": "15",
+   "text": "63",
+   "source": "PREREG_P4_draft.md: time-to-63 % in P is 1.1 min, so this keeps at least 11 points inside every time constant.",
    "ok": true
   },
   {
@@ -333,31 +249,10 @@
    "ok": true
   },
   {
-   "key": "t63",
-   "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: time-to-63 % in P is 1.1 min, so this keeps at least 11 points inside every time constant.",
-   "ok": true
-  },
-  {
    "key": "t63_min",
    "doc": "main.tex",
    "text": "1.1",
    "source": "PREREG_P4_draft.md: time-to-63 % in P is 1.1 min, so this keeps at least 11 points inside every time constant.",
-   "ok": true
-  },
-  {
-   "key": "clu_lo",
-   "doc": "main.tex",
-   "text": "13",
-   "source": "13",
-   "ok": true
-  },
-  {
-   "key": "clu_hi",
-   "doc": "main.tex",
-   "text": "54",
-   "source": "54",
    "ok": true
   },
   {
@@ -400,13 +295,6 @@
    "doc": "main.tex",
    "text": "60",
    "source": "PREREG_P4_draft.md: all step-run files at 27 and 60 °C;",
-   "ok": true
-  },
-  {
-   "key": "rh50_ref",
-   "doc": "main.tex",
-   "text": "30",
-   "source": "PREREG_P4_draft.md: which the adsorption branch reaches half its uptake at 30 % RH.",
    "ok": true
   },
   {
@@ -466,6 +354,27 @@
    "ok": true
   },
   {
+   "key": "clu_lo",
+   "doc": "main.tex",
+   "text": "13",
+   "source": "13",
+   "ok": true
+  },
+  {
+   "key": "clu_hi",
+   "doc": "main.tex",
+   "text": "54",
+   "source": "54",
+   "ok": true
+  },
+  {
+   "key": "margin4",
+   "doc": "main.tex",
+   "text": "10",
+   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
+   "ok": true
+  },
+  {
    "key": "margin",
    "doc": "main.tex",
    "text": "10",
@@ -515,69 +424,6 @@
    "ok": true
   },
   {
-   "key": "margin3",
-   "doc": "main.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
-   "ok": true
-  },
-  {
-   "key": "ub",
-   "doc": "main.tex",
-   "text": "96.5",
-   "source": "PREREG_P4_draft.md: it is a one-sided 96.5 % upper bound on the median",
-   "ok": true
-  },
-  {
-   "key": "margin4",
-   "doc": "main.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
-   "ok": true
-  },
-  {
-   "key": "dis_T",
-   "doc": "main.tex",
-   "text": "60",
-   "source": "PREREG_P4_draft.md: CAU-10-H at 60 °C has both the largest uptake k″ (3.16 against 1.59 pooled)",
-   "ok": true
-  },
-  {
-   "key": "dis_T",
-   "doc": "si.tex",
-   "text": "60",
-   "source": "PREREG_P4_draft.md: CAU-10-H at 60 °C has both the largest uptake k″ (3.16 against 1.59 pooled)",
-   "ok": true
-  },
-  {
-   "key": "dis_g1",
-   "doc": "main.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
-   "ok": true
-  },
-  {
-   "key": "dis_g1",
-   "doc": "si.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
-   "ok": true
-  },
-  {
-   "key": "dis_g2",
-   "doc": "main.tex",
-   "text": "42",
-   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
-   "ok": true
-  },
-  {
-   "key": "dis_g2",
-   "doc": "si.tex",
-   "text": "42",
-   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
-   "ok": true
-  },
-  {
    "key": "sigma",
    "doc": "main.tex",
    "text": "0.01",
@@ -592,45 +438,66 @@
    "ok": true
   },
   {
-   "key": "eps_thr",
+   "key": "dis_T",
    "doc": "main.tex",
-   "text": "0.2",
-   "source": "PREREG_P4_draft.md: (median RH of that tenth) is at least 0.2·w₃₀",
+   "text": "60",
+   "source": "PREREG_P4_draft.md: CAU-10-H at 60 °C has both the largest uptake k″ (3.16 against 1.59 pooled)",
    "ok": true
   },
   {
-   "key": "eps_rh",
-   "doc": "main.tex",
-   "text": "30",
-   "source": "PREREG_P4_draft.md: z holds: w normalised by the isotherm's uptake at 30 % RH",
+   "key": "dis_T",
+   "doc": "si.tex",
+   "text": "60",
+   "source": "PREREG_P4_draft.md: CAU-10-H at 60 °C has both the largest uptake k″ (3.16 against 1.59 pooled)",
    "ok": true
   },
   {
-   "key": "t63b",
+   "key": "dis_g1",
    "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
+   "text": "10",
+   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
    "ok": true
   },
   {
-   "key": "t63b",
-   "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
+   "key": "dis_g1",
+   "doc": "si.tex",
+   "text": "10",
+   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
    "ok": true
   },
   {
-   "key": "marg5",
+   "key": "dis_g2",
+   "doc": "main.tex",
+   "text": "42",
+   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
+   "ok": true
+  },
+  {
+   "key": "dis_g2",
+   "doc": "si.tex",
+   "text": "42",
+   "source": "PREREG_P4_draft.md: k″ closes 10 % to 42 % of the gap between B0 and F",
+   "ok": true
+  },
+  {
+   "key": "margin3",
    "doc": "main.tex",
    "text": "10",
    "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
    "ok": true
   },
   {
-   "key": "t63c",
+   "key": "ub",
    "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
+   "text": "96.5",
+   "source": "PREREG_P4_draft.md: it is a one-sided 96.5 % upper bound on the median",
+   "ok": true
+  },
+  {
+   "key": "rep_T60",
+   "doc": "main.tex",
+   "text": "60",
+   "source": "PREREG_P4_draft.md: At 60 °C they do not: 0.42 and 0.30",
    "ok": true
   },
   {
@@ -666,6 +533,104 @@
    "doc": "main.tex",
    "text": "0.41",
    "source": "0.41",
+   "ok": true
+  },
+  {
+   "key": "rep_cv60a",
+   "doc": "main.tex",
+   "text": "0.41",
+   "source": "0.41",
+   "ok": true
+  },
+  {
+   "key": "rep_T",
+   "doc": "main.tex",
+   "text": "27",
+   "source": "PREREG_P4_draft.md: At 27 °C the per-material k″ agree across the eight sorbents: coefficient of variation 0.07",
+   "ok": true
+  },
+  {
+   "key": "rep_cv",
+   "doc": "main.tex",
+   "text": "0.07",
+   "source": "0.07",
+   "ok": true
+  },
+  {
+   "key": "rep_cv_des",
+   "doc": "main.tex",
+   "text": "0.11",
+   "source": "0.11",
+   "ok": true
+  },
+  {
+   "key": "rep_cv60d",
+   "doc": "main.tex",
+   "text": "0.30",
+   "source": "0.30",
+   "ok": true
+  },
+  {
+   "key": "cvm60a",
+   "doc": "main.tex",
+   "text": "0.24",
+   "source": "0.24",
+   "ok": true
+  },
+  {
+   "key": "cvm60a",
+   "doc": "main.tex",
+   "text": "0.24",
+   "source": "0.24",
+   "ok": true
+  },
+  {
+   "key": "cvm60d",
+   "doc": "main.tex",
+   "text": "0.26",
+   "source": "0.26",
+   "ok": true
+  },
+  {
+   "key": "cvm27a",
+   "doc": "main.tex",
+   "text": "0.09",
+   "source": "0.09",
+   "ok": true
+  },
+  {
+   "key": "cvm27a",
+   "doc": "main.tex",
+   "text": "0.09",
+   "source": "0.09",
+   "ok": true
+  },
+  {
+   "key": "cvm27d",
+   "doc": "main.tex",
+   "text": "0.10",
+   "source": "0.10",
+   "ok": true
+  },
+  {
+   "key": "rep_agree",
+   "doc": "main.tex",
+   "text": "240",
+   "source": "240",
+   "ok": true
+  },
+  {
+   "key": "rep_cases",
+   "doc": "main.tex",
+   "text": "240",
+   "source": "240",
+   "ok": true
+  },
+  {
+   "key": "rep_Kerr",
+   "doc": "main.tex",
+   "text": "0.05",
+   "source": "0.05",
    "ok": true
   },
   {
@@ -802,24 +767,66 @@
    "ok": true
   },
   {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
+   "key": "res_folds",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
    "key": "res_b0b_r1",
    "doc": "main.tex",
    "text": "4",
    "source": "4",
-   "ok": true
-  },
-  {
-   "key": "res_rpool_37",
-   "doc": "main.tex",
-   "text": "0.3",
-   "source": "0.3",
-   "ok": true
-  },
-  {
-   "key": "res_rpool_39",
-   "doc": "main.tex",
-   "text": "-1.8",
-   "source": "-1.8",
    "ok": true
   },
   {
@@ -851,52 +858,17 @@
    "ok": true
   },
   {
-   "key": "res_ros_ratio",
+   "key": "res_rpool_37",
    "doc": "main.tex",
-   "text": "0.36",
-   "source": "0.36",
+   "text": "0.3",
+   "source": "0.3",
    "ok": true
   },
   {
-   "key": "res_alfu_ratio",
+   "key": "res_rpool_39",
    "doc": "main.tex",
-   "text": "0.42",
-   "source": "0.42",
-   "ok": true
-  },
-  {
-   "key": "res_mof_b0",
-   "doc": "main.tex",
-   "text": "0.0128",
-   "source": "0.0128",
-   "ok": true
-  },
-  {
-   "key": "res_mof_l1",
-   "doc": "main.tex",
-   "text": "0.0070",
-   "source": "0.0070",
-   "ok": true
-  },
-  {
-   "key": "res_mof_p",
-   "doc": "main.tex",
-   "text": "0.034",
-   "source": "0.034",
-   "ok": true
-  },
-  {
-   "key": "res_mof_ratio",
-   "doc": "main.tex",
-   "text": "0.55",
-   "source": "0.55",
-   "ok": true
-  },
-  {
-   "key": "fig_margin",
-   "doc": "main.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
+   "text": "-1.8",
+   "source": "-1.8",
    "ok": true
   },
   {
@@ -928,13 +900,6 @@
    "ok": true
   },
   {
-   "key": "res_Sbeats",
-   "doc": "main.tex",
-   "text": "3",
-   "source": "3",
-   "ok": true
-  },
-  {
    "key": "res_nnull",
    "doc": "main.tex",
    "text": "48",
@@ -949,10 +914,17 @@
    "ok": true
   },
   {
-   "key": "res_nnull",
+   "key": "res_beats_r2",
    "doc": "main.tex",
-   "text": "48",
-   "source": "48",
+   "text": "0",
+   "source": "0",
+   "ok": true
+  },
+  {
+   "key": "res_beats_r2",
+   "doc": "main.tex",
+   "text": "0",
+   "source": "0",
    "ok": true
   },
   {
@@ -991,13 +963,6 @@
    "ok": true
   },
   {
-   "key": "res_ub",
-   "doc": "main.tex",
-   "text": "96.5",
-   "source": "PREREG_P4_draft.md: it is a one-sided 96.5 % upper bound on the median",
-   "ok": true
-  },
-  {
    "key": "res_o7_r2",
    "doc": "main.tex",
    "text": "0.1",
@@ -1012,17 +977,17 @@
    "ok": true
   },
   {
+   "key": "res_ub",
+   "doc": "main.tex",
+   "text": "96.5",
+   "source": "PREREG_P4_draft.md: it is a one-sided 96.5 % upper bound on the median",
+   "ok": true
+  },
+  {
    "key": "res_st_r1",
    "doc": "main.tex",
    "text": "0.3",
    "source": "0.3",
-   "ok": true
-  },
-  {
-   "key": "res_t63pct2",
-   "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
    "ok": true
   },
   {
@@ -1100,6 +1065,13 @@
    "doc": "main.tex",
    "text": "0.010",
    "source": "0.010",
+   "ok": true
+  },
+  {
+   "key": "fig_margin",
+   "doc": "main.tex",
+   "text": "10",
+   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
    "ok": true
   },
   {
@@ -1334,6 +1306,20 @@
    "ok": true
   },
   {
+   "key": "res_ownk_med",
+   "doc": "main.tex",
+   "text": "15",
+   "source": "15",
+   "ok": true
+  },
+  {
+   "key": "res_ownk_med",
+   "doc": "main.tex",
+   "text": "15",
+   "source": "15",
+   "ok": true
+  },
+  {
    "key": "res_ep_n",
    "doc": "main.tex",
    "text": "8",
@@ -1530,17 +1516,59 @@
    "ok": true
   },
   {
+   "key": "res_ros_ratio",
+   "doc": "main.tex",
+   "text": "0.36",
+   "source": "0.36",
+   "ok": true
+  },
+  {
+   "key": "res_alfu_ratio",
+   "doc": "main.tex",
+   "text": "0.42",
+   "source": "0.42",
+   "ok": true
+  },
+  {
+   "key": "res_mof_b0",
+   "doc": "main.tex",
+   "text": "0.0128",
+   "source": "0.0128",
+   "ok": true
+  },
+  {
+   "key": "res_mof_l1",
+   "doc": "main.tex",
+   "text": "0.0070",
+   "source": "0.0070",
+   "ok": true
+  },
+  {
+   "key": "res_mof_p",
+   "doc": "main.tex",
+   "text": "0.034",
+   "source": "0.034",
+   "ok": true
+  },
+  {
+   "key": "res_mof_ratio",
+   "doc": "main.tex",
+   "text": "0.55",
+   "source": "0.55",
+   "ok": true
+  },
+  {
+   "key": "t63b",
+   "doc": "main.tex",
+   "text": "63",
+   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
+   "ok": true
+  },
+  {
    "key": "dis2_n",
    "doc": "main.tex",
    "text": "8",
    "source": "8",
-   "ok": true
-  },
-  {
-   "key": "dis_m10",
-   "doc": "main.tex",
-   "text": "10",
-   "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
    "ok": true
   },
   {
@@ -1586,34 +1614,6 @@
    "ok": true
   },
   {
-   "key": "cvm27a",
-   "doc": "main.tex",
-   "text": "0.09",
-   "source": "0.09",
-   "ok": true
-  },
-  {
-   "key": "cvm27a",
-   "doc": "main.tex",
-   "text": "0.09",
-   "source": "0.09",
-   "ok": true
-  },
-  {
-   "key": "cvm60a",
-   "doc": "main.tex",
-   "text": "0.24",
-   "source": "0.24",
-   "ok": true
-  },
-  {
-   "key": "cvm60a",
-   "doc": "main.tex",
-   "text": "0.24",
-   "source": "0.24",
-   "ok": true
-  },
-  {
    "key": "dis2_t63",
    "doc": "main.tex",
    "text": "17",
@@ -1625,13 +1625,6 @@
    "doc": "main.tex",
    "text": "17",
    "source": "17",
-   "ok": true
-  },
-  {
-   "key": "dis2_t63p",
-   "doc": "main.tex",
-   "text": "63",
-   "source": "PREREG_P4_draft.md: The relative error in time-to-63 % per segment.",
    "ok": true
   },
   {
@@ -1663,73 +1656,24 @@
    "ok": true
   },
   {
+   "key": "t63_p90",
+   "doc": "main.tex",
+   "text": "52",
+   "source": "52",
+   "ok": true
+  },
+  {
+   "key": "con_n",
+   "doc": "main.tex",
+   "text": "8",
+   "source": "8",
+   "ok": true
+  },
+  {
    "key": "dis2_m",
    "doc": "main.tex",
    "text": "10",
    "source": "PREREG_P4_draft.md: is at least 10 % (practical significance)",
-   "ok": true
-  },
-  {
-   "key": "rep_Kerr",
-   "doc": "main.tex",
-   "text": "0.05",
-   "source": "0.05",
-   "ok": true
-  },
-  {
-   "key": "rep_T",
-   "doc": "main.tex",
-   "text": "27",
-   "source": "PREREG_P4_draft.md: At 27 °C the per-material k″ agree across the eight sorbents: coefficient of variation 0.07",
-   "ok": true
-  },
-  {
-   "key": "rep_cv",
-   "doc": "main.tex",
-   "text": "0.07",
-   "source": "0.07",
-   "ok": true
-  },
-  {
-   "key": "rep_cv_des",
-   "doc": "main.tex",
-   "text": "0.11",
-   "source": "0.11",
-   "ok": true
-  },
-  {
-   "key": "rep_cv60d",
-   "doc": "main.tex",
-   "text": "0.30",
-   "source": "0.30",
-   "ok": true
-  },
-  {
-   "key": "cvm27d",
-   "doc": "main.tex",
-   "text": "0.10",
-   "source": "0.10",
-   "ok": true
-  },
-  {
-   "key": "cvm60d",
-   "doc": "main.tex",
-   "text": "0.26",
-   "source": "0.26",
-   "ok": true
-  },
-  {
-   "key": "rep_agree",
-   "doc": "main.tex",
-   "text": "240",
-   "source": "240",
-   "ok": true
-  },
-  {
-   "key": "rep_cases",
-   "doc": "main.tex",
-   "text": "240",
-   "source": "240",
    "ok": true
   },
   {

@@ -1,6 +1,6 @@
 % Paper 4 Supplementary Information. Built and checked by paper/tex/build_ms.py with main.tex.
 \documentclass[11pt]{article}
-\usepackage[letterpaper,margin=1in]{geometry}
+\usepackage[a4paper,margin=1in]{geometry}
 \usepackage{fontspec}   % XeTeX (tectonic): Latin Modern OpenType
 \usepackage{amsmath,amssymb}
 \usepackage{graphicx}
@@ -18,7 +18,7 @@
 \renewcommand{\thefigure}{S\arabic{figure}}
 \renewcommand{\theequation}{S\arabic{equation}}
 
-\title{Supplementary Material for: No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test}
+\title{Supplementary Material for: Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters}
 \author{Abdulhamid Batayhi\\[4pt]
 \normalsize Department of Mechatronics Engineering, Faculty of Mechanical Engineering,\\ \normalsize Yildiz
 Technical University, \ID{34220} Istanbul, T\"urkiye\\[2pt] \normalsize E-mail: abdulhamid.batayhi@std.yildiz.edu.tr}
@@ -30,7 +30,7 @@ Technical University, \ID{34220} Istanbul, T\"urkiye\\[2pt] \normalsize E-mail: 
 \begin{document}
 \maketitle
 
-\section*{Supporting Note~\snote{1}: The learned models and their harness record}\pdfbookmark{Supporting Note S1: The learned models and their harness record}{sn1}
+\section*{Supplementary Note~\snote{1}: The learned models and their harness record}\pdfbookmark{Supplementary Note S1: The learned models and their harness record}{sn1}
 
 \paragraph{Models.} The gray box L1 multiplies the rate of B0 by a bounded positive factor,
 \begin{equation}
@@ -104,10 +104,10 @@ seed.}\label{tab:harness}}
 \input{tab_harness_l1.tex}
 }
 
-\section*{Supporting Note~\snote{2}: The B2 harness}\pdfbookmark{Supporting Note S2: The B2 harness}{sn2}
+\section*{Supplementary Note~\snote{2}: The B2 harness}\pdfbookmark{Supplementary Note S2: The B2 harness}{sn2}
 
 \paragraph{Design.} The harness of H4a$'$ (version~\ID{2}, committed before its first run; an earlier version was
-revised after an independent AI-assisted review (Acknowledgments of the main text), and its only run was stopped before any result was read) uses the real forcing,
+revised after an independent AI-assisted review (declaration of generative AI in the main text), and its only run was stopped before any result was read) uses the real forcing,
 isotherms and dry masses of the primary set and the two composites, and first-order autoregressive
 noise ($\sigma = \V{si2_sig}{0.01}$~wt\%, $\varphi = \V{si2_phi}{0.9}$), except in world C3, which is the world of
 Note~\snote{1} with its independent noise of the same $\sigma$. Each world runs the \V{si2_nfold}{8} LOSO folds; in each fold B0 and B2 are fitted on the training
@@ -175,7 +175,7 @@ C3.}\label{tab:harnessb2}
 \input{tab_harness_b2.tex}
 \end{table}
 
-\section*{Supporting Note~\snote{3}: Whole families held out (H4c)}\pdfbookmark{Supporting Note S3: Whole families held out (H4c)}{sn3}
+\section*{Supplementary Note~\snote{3}: Whole families held out (H4c)}\pdfbookmark{Supplementary Note S3: Whole families held out (H4c)}{sn3}
 
 Two of the four family folds differ from a single-sorbent fold: the aluminum carboxylate rods and the zinc triazolate
 fluorides. Table~\ref{tab:h4c} compares, for each of their materials, the median held-out error of B0 and B2 when the
@@ -186,12 +186,12 @@ descriptive and carries no test, as pre-registered.
 \centering
 \small
 \caption{Median held-out error over each material's own segments (parent and composite separately, unlike the pooled
-fold medians of Table~\ID{1} of the main text), held out alone (LOSO) or with its whole family (LOFO), for B0 and B2 under
+fold medians of Table~\ID{5} of the main text), held out alone (LOSO) or with its whole family (LOFO), for B0 and B2 under
 the primary dry-mass rule.}\label{tab:h4c}
 \input{tab_h4c.tex}
 \end{table}
 
-\section*{Supporting Note~\snote{4}: Strata, secondary metrics, exploratory checks}\pdfbookmark{Supporting Note S4: Strata, secondary metrics, exploratory checks}{sn4}
+\section*{Supplementary Note~\snote{4}: Strata, secondary metrics, exploratory checks}\pdfbookmark{Supplementary Note S4: Strata, secondary metrics, exploratory checks}{sn4}
 
 The protocol reports the temperature and direction strata separately, and among its secondary metrics are two
 error measures: the relative
@@ -206,7 +206,7 @@ B0 with the held-out sorbent's own end points and its own rate constant fitted o
 B0's median error by \V{si4_j2}{26}\,\% (R2) and \V{si4_j1}{25}\,\% (R1) at the median over held-out sorbents,
 somewhat less than the sum of the two separate medians; it is not a best case: under R2 it scored worse in the Al-fumarate fold
 than the end-point oracle alone and than B0 itself, and under R1 worse than the own-$\kpp$ oracle alone in the
-Al-fumarate and MOF-303 folds. Second, Figure~\ref{fig:s1} plots each sorbent's own rate constant, fitted in
+Al-fumarate and MOF-303 folds. Second, Figure~\ID{6} of the main text plots each sorbent's own rate constant, fitted in
 sample before the freeze, against its half-loading humidity; no stratum shows a significant rank correlation, though
 with eight sorbents only strong correlations could be detected. Under R1, with the half-loading humidity recomputed
 from the isotherms under that rule, all four correlations are negative and none is significant ($\rho$ from
@@ -221,37 +221,30 @@ folds.}\label{tab:secondary}
 \input{tab_secondary.tex}
 \end{table}
 
-\begin{figure}[h]
-\centering
-\makebox[\linewidth]{\includegraphics{../../figures/out/fig_s1.pdf}}
-\caption{Each sorbent's own rate constant $\kpp$ (wt\% mg min$^{-1}$ per \% RH; in-sample fit by the scored metric,
-R2) against its half-loading humidity, per temperature and direction. Filled: the eight sorbents, over which the
-Spearman rank correlation and its exact two-sided $p$ are computed; open: the two composites (not counted).
-Exploratory.}\label{fig:s1}
-\end{figure}
 
 \FloatBarrier
-\section*{Supporting Note~\snote{5}: Numerical data of the figures}\pdfbookmark{Supporting Note S5: Numerical data of the figures}{sn5}
+\section*{Supplementary Note~\snote{5}: Numerical data of the figures}\pdfbookmark{Supplementary Note S5: Numerical data of the figures}{sn5}
 
 The file \texttt{figure\_data.zip} holds one comma-separated file per figure with data, written by the figure's script
 from the plotted artists when the figure is drawn, so the values are exactly those shown:
 \begin{itemize}
-\item \texttt{fig1\_data.data.csv}: Figure~\ID{2} (isotherms, normalized step responses, within-run repeatability per sorbent and
+\item \texttt{fig1\_data.data.csv}: Figure~\ID{3} (isotherms, normalized step responses, within-run repeatability per sorbent and
   temperature);
-\item \texttt{fig\_trajectories.data.csv}: Figure~\ID{3} (measured uptake and the three model predictions in the three
+\item \texttt{fig\_trajectories.data.csv}: Figure~\ID{4} (measured uptake and the three model predictions in the three
   segments);
-\item \texttt{\ID{fig\_harness\_l1.data.csv}}: Figure~\ID{4} (error ratios of the learned models per harness round, world and
-  held-out sorbent);
 \item \texttt{fig\_results.data.csv}: Figure~\ID{5} (relative improvement per held-out sorbent under both dry-mass
   rules; median errors of B0, the end-point oracle and B0$^{*}$; noise floors);
-\item \texttt{\ID{fig\_s1.data.csv}}: Figure~S\ID{1};
+\item \texttt{\ID{fig\_rh50\_k.data.csv}}: Figure~\ID{6} (each sorbent's own rate constant against its half-loading
+  humidity);
+\item \texttt{\ID{fig\_harness\_l1.data.csv}}: Figure~\ID{7} (error ratios of the learned models per harness round, world and
+  held-out sorbent);
 \item \texttt{fig\_toc.data.csv}: the graphical abstract.
 \end{itemize}
 Each file has the columns \texttt{panel}, \texttt{series} (what the plotted series is: model, sorbent, rule, world),
 \texttt{x}, \texttt{y}, the panel's axis labels, and, for panels whose horizontal axis is categorical, the category
 names in order (the $x$ value is then the category index, shifted slightly to separate overlapping markers).
-Horizontal reference lines appear as series named ``reference line'' with $x$ in axes fractions. Point series on a numeric axis may also be shifted to separate overlapping markers (Figure~\ID{4}: the harness round shifted by held-out sorbent; graphical abstract: the sorbent index shifted by dry-mass rule). Series use the code's identifiers: CAU-10 is CAU-10-H, Syloid is Syloid AL-1, B0star is B0$^{*}$ and B0\_endpoint\_oracle the end-point oracle. Figure~\ID{1} is a
-schematic without numerical data. Tables~S\ID{1}--S\ID{4} are themselves the numerical data of the two harnesses, the family
+Horizontal reference lines appear as series named ``reference line'' with $x$ in axes fractions. Point series on a numeric axis may also be shifted to separate overlapping markers (Figure~\ID{7}: the harness round shifted by held-out sorbent; graphical abstract: the sorbent index shifted by dry-mass rule). Series use the code's identifiers: CAU-10 is CAU-10-H, Syloid is Syloid AL-1, B0star is B0$^{*}$ and B0\_endpoint\_oracle the end-point oracle. Figures~\ID{1} and~\ID{2} are
+schematics without numerical data. Tables~S\ID{1}--S\ID{4} are themselves the numerical data of the two harnesses, the family
 folds and the secondary metrics.
 
 {\raggedright\input{refs_si.tex}}

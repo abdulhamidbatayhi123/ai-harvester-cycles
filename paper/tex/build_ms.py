@@ -56,7 +56,7 @@ BS = chr(92)
 TECTONIC = os.environ.get("TECTONIC") or shutil.which("tectonic") or "tectonic"
 DOCS = ("main.tex", "si.tex")
 FIGDIR = "figures/out/"
-SCHEMATIC_FIGURES = {"fig_workflow.pdf"}   # figures without numerical data (exempt from the data-file check)
+SCHEMATIC_FIGURES = {"fig_workflow.pdf", "fig_setup.pdf"}   # figures without numerical data (exempt from the data-file check)
 WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
 
 
@@ -623,7 +623,7 @@ def load_bindings(path):
 
 # Supporting tables and figures that the main text cites by number (it cannot use ref into si.tex): the number LaTeX
 # printed for each label in si.aux must be the one main.tex uses, and the SI tables must run S1..Sn without a gap
-SI_NUMBERS = {"tab:harness": "S1", "tab:harnessb2": "S2", "tab:h4c": "S3", "tab:secondary": "S4", "fig:s1": "S1"}
+SI_NUMBERS = {"tab:harness": "S1", "tab:harnessb2": "S2", "tab:h4c": "S3", "tab:secondary": "S4"}   # Fig. S1 moved to the main text (Figure 6) in v1.2.0
 
 
 def gate_si_numbers(outdir, fails, report):

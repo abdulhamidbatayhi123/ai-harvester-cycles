@@ -56,14 +56,14 @@ def main():
     import zipfile
     figout = os.path.join(ROOT, "figures", "out")
     csvs = sorted(f for f in os.listdir(figout) if f.endswith(".data.csv"))
-    need = {os.path.splitext(os.path.basename(p))[0] + ".data.csv" for p in figs if "fig_workflow" not in p}
+    need = {os.path.splitext(os.path.basename(p))[0] + ".data.csv" for p in figs if "fig_workflow" not in p and "fig_setup" not in p}
     need.add("fig_toc.data.csv")
     assert need <= set(csvs), f"figure data missing: {sorted(need - set(csvs))}"
     readme = ("Numerical data of the figures (Supplementary Note S5). One CSV per figure, written from the plotted artists.\n"
               "Columns: panel, series, x, y, x_label, y_label, x_tick_labels_if_categorical.\n"
               + "".join(f"{os.path.splitext(os.path.basename(p))[0]}.data.csv = {name.replace('Figure', 'Figure ')}\n"
-                        for p, name in figs.items() if "fig_workflow" not in p)
-              + "fig_toc.data.csv = graphical abstract. Figure 1 is a schematic without data.\n")
+                        for p, name in figs.items() if "fig_workflow" not in p and "fig_setup" not in p)
+              + "fig_toc.data.csv = graphical abstract. Figures 1 and 2 are schematics without data.\n")
     with zipfile.ZipFile(os.path.join(OUT, "figure_data.zip"), "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("README.txt", readme)
         for f in sorted(need):

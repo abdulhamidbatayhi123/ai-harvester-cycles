@@ -1,0 +1,2472 @@
+{
+ "Aristov2008New": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     13
+    ]
+   ],
+   "date-time": "2026-10-13T00:26:47Z",
+   "timestamp": 1791851207543,
+   "version": "4.3.4"
+  },
+  "reference-count": 11,
+  "publisher": "Elsevier BV",
+  "issue": "19-20",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2008,
+       9,
+       1
+      ]
+     ],
+     "date-time": "2008-09-01T00:00:00Z",
+     "timestamp": 1220227200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "International Journal of Heat and Mass Transfer"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.ijheatmasstransfer.2007.10.042",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2008,
+     4,
+     30
+    ]
+   ],
+   "date-time": "2008-04-30T11:09:17Z",
+   "timestamp": 1209553757000
+  },
+  "page": "4966-4972",
+  "source": "Crossref",
+  "is-referenced-by-count": 164,
+  "title": [
+   "A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: Experiment"
+  ],
+  "prefix": "10.1016",
+  "volume": "51",
+  "author": [
+   {
+    "given": "Yu.I.",
+    "family": "Aristov",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "B.",
+    "family": "Dawoud",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "I.S.",
+    "family": "Glaznev",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "A.",
+    "family": "Elyas",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib1",
+    "unstructured": "R. Lang, M. Roth, M. Stricker, Development of a modular zeolite-water heat pump, in: Proceeding of International Sorption Heat Pump Conference ISHPC 99, Munich, Germany, 1999, pp. 611–618."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib2",
+    "unstructured": "M. Stricker, Entwicklung einer mehrmodularen Zeolith-Wasser-AdsorptionswДrme-pumpe, PhD thesis, RWTH Aachen University, VDI Verlag, Germany, 2003."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "273",
+    "DOI": "10.1016/S0017-9310(02)00288-0",
+    "article-title": "Experimental study on the kinetics of water vapour sorption on selective water sorbents, silica-gels and alumina under typical operating conditions of sorption heat pumps",
+    "volume": "46",
+    "author": "Dawoud",
+    "year": "2003",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib4",
+    "unstructured": "B. Dawoud, J. Pfeiffer, Yu.I. Aristov, Kinetics of water sorption on sorbent “CaCl2 in silica” under typical conditions of an adsorption heat pump; Influence of the grain size, in: Proceeding of V Minsk International Seminar Heat Pipes, Heat Pumps, Refrigerators, Minsk, Belarus, 2003, pp. 306–314."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib5",
+    "unstructured": "L. Schnabel, H.-M. Henning, Experimental and simulation study on the kinetics of water vapor adsorption on different kinds of adsorptive material matrices, in: Proceeding of the International Conference on Sorption Heat Pumps, ISHPC05, June 22–24, Denver, CO, USA, Paper No. 39, 2005, pp. 1–8."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib6",
+    "unstructured": "L. Schnabel, G. Munz, H.-M. Henning, Experimental study on the kinetics of water vapor adsorption, OTTI in: Proceedings of the International Conference on Solar Air Conditioning, October 6th to 7th, Kloster Banz, Bad Staffelstein, Germany, 2005."
+   },
+   {
+    "issue": "2",
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "325",
+    "DOI": "10.1007/BF02068130",
+    "article-title": "Selective water sorbents for multiple applications: 1. CaCl2 confined in mesopores of the silica gel: sorption properties",
+    "volume": "59",
+    "author": "Aristov",
+    "year": "1996",
+    "journal-title": "React. Kinet. Catal. Lett."
+   },
+   {
+    "issue": "11",
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "1540",
+    "DOI": "10.1039/TF9555101540",
+    "article-title": "Part 10. Formulae for diffusion into spheres and their application to chromatography",
+    "volume": "51",
+    "author": "Glueckauf",
+    "year": "1955",
+    "journal-title": "Trans. Faraday Soc."
+   },
+   {
+    "issue": "5",
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "1453",
+    "DOI": "10.1016/j.ces.2005.08.033",
+    "article-title": "Kinetics of water sorption on SWS-1L (calcium chloride confined to mesoporous silica gel): influence of grain size and temperature",
+    "volume": "61",
+    "author": "Aristov",
+    "year": "2006",
+    "journal-title": "Chem. Eng. Sci."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "246",
+    "DOI": "10.1016/j.ijheatmasstransfer.2007.04.009",
+    "article-title": "A new methodology of studying the dynamics of water sorption/ desorption under real operating conditions of adsorption heat pumps: Modelling of coupled heat and mass transfer",
+    "volume": "51",
+    "author": "Okunev",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2007.10.042_bib11",
+    "series-title": "Diffusion in Zeolites and Other Microporous Solids",
+    "author": "Kaerger",
+    "year": "1994"
+   }
+  ],
+  "container-title": [
+   "International Journal of Heat and Mass Transfer"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0017931008001610?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0017931008001610?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     12,
+     29
+    ]
+   ],
+   "date-time": "2018-12-29T05:54:59Z",
+   "timestamp": 1546062899000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0017931008001610"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  },
+  "references-count": 11,
+  "journal-issue": {
+   "issue": "19-20",
+   "published-print": {
+    "date-parts": [
+     [
+      2008,
+      9
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0017931008001610"
+  ],
+  "URL": "https://doi.org/10.1016/j.ijheatmasstransfer.2007.10.042",
+  "relation": {},
+  "ISSN": [
+   "0017-9310"
+  ],
+  "issn-type": [
+   {
+    "value": "0017-9310",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2008,
+     9
+    ]
+   ]
+  }
+ },
+ "Glaznev2010Effect": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     16
+    ]
+   ],
+   "date-time": "2026-02-16T20:58:55Z",
+   "timestamp": 1771275535027,
+   "version": "3.50.1"
+  },
+  "reference-count": 26,
+  "publisher": "Elsevier BV",
+  "issue": "9-10",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-017"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-037"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-012"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-029"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2010,
+       4,
+       1
+      ]
+     ],
+     "date-time": "2010-04-01T00:00:00Z",
+     "timestamp": 1270080000000
+    },
+    "content-version": "stm-asf",
+    "delay-in-days": 0,
+    "URL": "https://doi.org/10.15223/policy-004"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "International Journal of Heat and Mass Transfer"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2010,
+     4
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.ijheatmasstransfer.2009.12.069",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2010,
+     1,
+     25
+    ]
+   ],
+   "date-time": "2010-01-25T02:04:41Z",
+   "timestamp": 1264385081000
+  },
+  "page": "1893-1898",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 85,
+  "title": [
+   "The effect of cycle boundary conditions and adsorbent grain size on the water sorption dynamics in adsorption chillers"
+  ],
+  "prefix": "10.1016",
+  "volume": "53",
+  "author": [
+   {
+    "given": "I.S.",
+    "family": "Glaznev",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   },
+   {
+    "given": "Yu.I.",
+    "family": "Aristov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "role": "author",
+      "vocabulary": "crossref"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib1",
+    "doi-asserted-by": "crossref",
+    "first-page": "289",
+    "DOI": "10.1016/0890-4332(93)90051-V",
+    "article-title": "Solid sorption: an alternative to CFCs",
+    "volume": "13",
+    "author": "Meunier",
+    "year": "1993",
+    "journal-title": "Heat Recov. Syst. CHP"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib2",
+    "doi-asserted-by": "crossref",
+    "first-page": "5",
+    "DOI": "10.1016/S0140-7007(98)00048-6",
+    "article-title": "Thermodynamic based comparison of sorption systems for cooling and heat pumping",
+    "volume": "22",
+    "author": "Pons",
+    "year": "1999",
+    "journal-title": "Int. J. Refrig."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "675",
+    "DOI": "10.1016/j.ijrefrig.2009.01.022",
+    "article-title": "Optimal adsorbent for adsorptive heat transformers: dynamic considerations",
+    "volume": "32",
+    "author": "Aristov",
+    "year": "2009",
+    "journal-title": "Int. J. Refrig."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib4",
+    "unstructured": "Y. Yonezawa, M. Matsushita, K. Oku, H. Nakano, S. Okumura, M. Yoshihara, A. Sakai, A. Morikawa, Adsorption Refrigeration System. US Patent 4881376, 1989."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib5",
+    "first-page": "96",
+    "article-title": "Adsorption chillers using low-temperature heat sources",
+    "volume": "39",
+    "author": "Matsushita",
+    "year": "1987",
+    "journal-title": "Energy Conserv."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "1177",
+    "DOI": "10.1021/je0255067",
+    "article-title": "Adsorption characteristics of silica gel–water system",
+    "volume": "47",
+    "author": "Chua",
+    "year": "2002",
+    "journal-title": "J. Chem. Eng. Data"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "659",
+    "DOI": "10.1023/B:JTAN.0000028045.96239.7e",
+    "article-title": "Investigation of the isotherms of silica gel+water system: TG and volumetric methods",
+    "volume": "76",
+    "author": "Wang",
+    "year": "2004",
+    "journal-title": "J. Therm. Anal. Calorim."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "65",
+    "DOI": "10.1016/j.micromeso.2006.06.008",
+    "article-title": "Kinetics of water adsorption on silica Fuji Davison RD",
+    "volume": "96",
+    "author": "Aristov",
+    "year": "2006",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib9",
+    "first-page": "348",
+    "volume": "2",
+    "author": "Saha",
+    "year": "1995",
+    "journal-title": "ASHRAE Trans.: Res. 101 Part"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "4966",
+    "DOI": "10.1016/j.ijheatmasstransfer.2007.10.042",
+    "article-title": "A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: Experiment",
+    "volume": "51",
+    "author": "Aristov",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib11",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1080/01457631003604335",
+    "article-title": "Effect of residual gas on water adsorption dynamics under typical conditions of an adsorptive chiller",
+    "volume": "31",
+    "author": "Glaznev",
+    "year": "2010",
+    "journal-title": "Heat Transfer Eng. J."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "5823",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.04.061",
+    "article-title": "Kinetics of water adsorption on loose grains of SWS-1L under isobaric stages of adsorption heat pumps: the effect of residual air",
+    "volume": "51",
+    "author": "Glaznev",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "1774",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.09.031",
+    "article-title": "Kinetics of water adsorption/desorption under isobaric stages of adsorption heat transformers: the effect of isobar shape",
+    "volume": "52",
+    "author": "Glaznev",
+    "year": "2009",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib14",
+    "doi-asserted-by": "crossref",
+    "first-page": "52",
+    "DOI": "10.1252/jcej.17.52",
+    "article-title": "Fundamental study on solar powered adsorption cooling system",
+    "volume": "17",
+    "author": "Sakoda",
+    "year": "1984",
+    "journal-title": "J. Chem. Eng. Japan"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib15",
+    "doi-asserted-by": "crossref",
+    "first-page": "246",
+    "DOI": "10.1016/j.ijheatmasstransfer.2007.04.009",
+    "article-title": "A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: modeling of coupled heat and mass transfer",
+    "volume": "51",
+    "author": "Okunev",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib16",
+    "first-page": "358",
+    "article-title": "Experimental investigation of a silica gel–water adsorption refrigeration cycle – the influence of operating conditions on cooling output and COP",
+    "volume": "101",
+    "author": "Boelman",
+    "year": "1995",
+    "journal-title": "ASHRAE Trans."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "516",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.06.018",
+    "article-title": "A new generation cooling device employing CaCl2-in-silica gel–water system",
+    "volume": "52",
+    "author": "Saha",
+    "year": "2009",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib18",
+    "doi-asserted-by": "crossref",
+    "first-page": "659",
+    "DOI": "10.1016/j.ijheatmasstransfer.2003.08.010",
+    "article-title": "Transient modeling of a two bed silica gel–water adsorption chiller",
+    "volume": "47",
+    "author": "Chua",
+    "year": "2004",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib19",
+    "doi-asserted-by": "crossref",
+    "first-page": "1073",
+    "DOI": "10.1016/j.ijrefrig.2005.03.001",
+    "article-title": "Study of a novel silica gel–water adsorption chiller: part I. Design and performance prediction",
+    "volume": "28",
+    "author": "Wang",
+    "year": "2005",
+    "journal-title": "Int. J. Refrig."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib20",
+    "unstructured": "Yu.I. Aristov, A. Sapienza, A. Freni, D.S. Ovoschnikov, G. Restuccia, Reallocation of adsorption and desorption times for optimizing the cooling cycle parameters, Int. J. Refrig., submitted for publication."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib21",
+    "series-title": "Mathematics of Diffusion",
+    "author": "Crank",
+    "year": "1975"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "605",
+    "DOI": "10.1016/S0360-5442(99)00018-3",
+    "article-title": "Momentum and heat transfer in the adsorbent of a waste-heat adsorption cooling system",
+    "volume": "24",
+    "author": "Zhang",
+    "year": "1999",
+    "journal-title": "Energy"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib23",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.1016/S1364-0321(02)00010-2",
+    "article-title": "Review of mathematical investigation on the closed adsorption heat pump and cooling systems",
+    "volume": "6",
+    "author": "Yong",
+    "year": "2002",
+    "journal-title": "Renewable Sustainable Energy Rev."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "3321",
+    "DOI": "10.1016/S0017-9310(02)00045-5",
+    "article-title": "A non-uniform temperature non-uniform pressure dynamic model of heat and mass transfer in compact adsorbent beds",
+    "volume": "45",
+    "author": "Marletta",
+    "year": "2002",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib25",
+    "doi-asserted-by": "crossref",
+    "first-page": "298",
+    "DOI": "10.1021/ie9802008",
+    "article-title": "Experimental tests and predictive model of an adsorptive air conditioning unit",
+    "volume": "38",
+    "author": "Poyelle",
+    "year": "1999",
+    "journal-title": "Ind. Eng. Chem. Res."
+   },
+   {
+    "key": "10.1016/j.ijheatmasstransfer.2009.12.069_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "5872",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.01.037",
+    "article-title": "Dynamics of water sorption on a single adsorbent grain caused by a large pressure jump: modeling of coupled heat and mass transfer",
+    "volume": "51",
+    "author": "Okunev",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   }
+  ],
+  "container-title": [
+   "International Journal of Heat and Mass Transfer"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0017931009007406?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0017931009007406?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     9,
+     16
+    ]
+   ],
+   "date-time": "2025-09-16T22:27:57Z",
+   "timestamp": 1758061677000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0017931009007406"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2010,
+     4
+    ]
+   ]
+  },
+  "references-count": 26,
+  "journal-issue": {
+   "issue": "9-10",
+   "published-print": {
+    "date-parts": [
+     [
+      2010,
+      4
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S0017931009007406"
+  ],
+  "URL": "https://doi.org/10.1016/j.ijheatmasstransfer.2009.12.069",
+  "relation": {},
+  "ISSN": [
+   "0017-9310"
+  ],
+  "issn-type": [
+   {
+    "value": "0017-9310",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2010,
+     4
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "The effect of cycle boundary conditions and adsorbent grain size on the water sorption dynamics in adsorption chillers",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "International Journal of Heat and Mass Transfer",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.ijheatmasstransfer.2009.12.069",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "Copyright © 2010 Elsevier Ltd. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ },
+ "Aristov2013Challenging": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     20
+    ]
+   ],
+   "date-time": "2026-10-20T02:10:11Z",
+   "timestamp": 1792462211641,
+   "version": "4.5.0"
+  },
+  "reference-count": 92,
+  "publisher": "Elsevier BV",
+  "issue": "2",
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Applied Thermal Engineering"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2013,
+     2
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.applthermaleng.2011.09.003",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2011,
+     9,
+     10
+    ]
+   ],
+   "date-time": "2011-09-10T07:15:24Z",
+   "timestamp": 1315638924000
+  },
+  "page": "1610-1618",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 308,
+  "title": [
+   "Challenging offers of material science for adsorption heat transformation: A review"
+  ],
+  "prefix": "10.1016",
+  "volume": "50",
+  "author": [
+   {
+    "given": "Yuriy I.",
+    "family": "Aristov",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib1",
+    "unstructured": "Book of Abstracts of the 1st Int. Symposium on Innovative Materials for Processes in Energy Systems, October 28–31, 2007, Kyoto, Japan."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib2",
+    "series-title": "Innovative Materials for Processes in Energy Systems",
+    "isbn-type": "print",
+    "year": "2010",
+    "ISBN": "https://id.crossref.org/isbn/9810876149"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib3",
+    "doi-asserted-by": "crossref",
+    "first-page": "285",
+    "DOI": "10.1243/095440805X6982",
+    "article-title": "Review of trends in solid sorption refrigeration and heat pumping technology",
+    "author": "Critoph",
+    "year": "2005",
+    "journal-title": "J. Process Mech. Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib4",
+    "doi-asserted-by": "crossref",
+    "first-page": "518",
+    "DOI": "10.1016/j.rser.2007.12.002",
+    "article-title": "A review on adsorption working pairs for refrigeration",
+    "volume": "13",
+    "author": "Wang",
+    "year": "2009",
+    "journal-title": "Renewable Sustainable Energy Rev."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib5",
+    "first-page": "1241",
+    "article-title": "Novel materials for adsorptive heat pumping and storage: screening and nanotailoring of sorption properties (review)",
+    "volume": "40",
+    "author": "Aristov",
+    "year": "2007",
+    "journal-title": "J. Chem. Engn. Jpn."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib6",
+    "doi-asserted-by": "crossref",
+    "first-page": "344",
+    "DOI": "10.1016/j.rser.2009.08.001",
+    "article-title": "A review on adsorption refrigeration technology and adsorption deterioration in physical adsorption systems",
+    "volume": "14",
+    "author": "Wang",
+    "year": "2010",
+    "journal-title": "Renewable Sustainable Energy Rev."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib7",
+    "doi-asserted-by": "crossref",
+    "first-page": "2907",
+    "DOI": "10.1016/j.ces.2008.03.011",
+    "article-title": "Universal relation between the boundary temperatures of a basic cycle of sorption heat machines",
+    "volume": "63",
+    "author": "Aristov",
+    "year": "2008",
+    "journal-title": "Chem. Engn. Sci."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib8",
+    "doi-asserted-by": "crossref",
+    "first-page": "419",
+    "DOI": "10.1016/j.cej.2007.07.026",
+    "article-title": "Chemical and adsorption heat pumps: comments on the second law efficiency",
+    "volume": "136",
+    "author": "Sharonov",
+    "year": "2008",
+    "journal-title": "Chem. Engn. J."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib9",
+    "doi-asserted-by": "crossref",
+    "first-page": "43",
+    "DOI": "10.1016/1359-4311(96)00019-1",
+    "article-title": "Second-law analysis of adsorptive refrigeration cycles: the role of thermal coupling entropy production",
+    "volume": "17",
+    "author": "Meunier",
+    "year": "1997",
+    "journal-title": "Appl. Thermal Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib10",
+    "doi-asserted-by": "crossref",
+    "first-page": "1774",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.09.031",
+    "article-title": "Kinetics of water adsorption/desorption under isobaric stages of adsorption heat transformers: the effect of isobar shape",
+    "volume": "52",
+    "author": "Glaznev",
+    "year": "2009",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib11",
+    "series-title": "Adsorption, Specific Surface, Porosity",
+    "author": "Greg",
+    "year": "1967"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib12",
+    "doi-asserted-by": "crossref",
+    "first-page": "21",
+    "DOI": "10.1016/0038-092X(88)90111-9",
+    "article-title": "Performance limitation of adsorption cycles for solar cooling",
+    "volume": "41",
+    "author": "Critoph",
+    "year": "1988",
+    "journal-title": "Solar Energy"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib13",
+    "doi-asserted-by": "crossref",
+    "first-page": "111902",
+    "DOI": "10.1063/1.2780117",
+    "article-title": "Thermodynamic formalism of minimum heat source temperature for driving advanced adsorption cooling device",
+    "volume": "91",
+    "author": "Saha",
+    "year": "2007",
+    "journal-title": "Appl. Phys. Lett."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib14",
+    "volume": "vol. 1–5",
+    "year": "2002"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib15",
+    "unstructured": "Proceedings of 16th Int. Zeolite Conference joint with the 7th Int. Mesostructured Materials Symposium, Sorrento, Italy, July 4–9, 2010."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib16",
+    "series-title": "The Chemistry of Silica",
+    "author": "Iler",
+    "year": "1978"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib17",
+    "doi-asserted-by": "crossref",
+    "first-page": "516",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.06.018",
+    "article-title": "A new generation cooling device employing CaCl2-in-silica gel–water system",
+    "volume": "52",
+    "author": "Saha",
+    "year": "2009",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib18",
+    "unstructured": "Y. Yonezawa, et al., Adsorption Refrigeration System, US Patent N4881376, 1989."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib19",
+    "first-page": "50",
+    "article-title": "Experimental investigation of an advanced adsorption refrigeration",
+    "volume": "103",
+    "author": "Saha",
+    "year": "1997",
+    "journal-title": "ASHRAE Trans."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib20",
+    "doi-asserted-by": "crossref",
+    "first-page": "741",
+    "DOI": "10.1038/127741a0",
+    "article-title": "Coherent expanded aerogels and jellies",
+    "volume": "127",
+    "author": "Kistler",
+    "year": "1931",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib21",
+    "doi-asserted-by": "crossref",
+    "first-page": "10834",
+    "DOI": "10.1021/ja00053a020",
+    "article-title": "A new family of mesoporous molecular sieves prepared with liquid crystal templates",
+    "volume": "114",
+    "author": "Beck",
+    "year": "1992",
+    "journal-title": "J. Am. Chem. Soc."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib22",
+    "doi-asserted-by": "crossref",
+    "first-page": "170",
+    "DOI": "10.1016/j.micromeso.2009.03.046",
+    "article-title": "Verified syntheses of mesoporous materials",
+    "volume": "125",
+    "author": "Meynen",
+    "year": "2009",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib23",
+    "unstructured": "www.iza-online.org, Int. Zeolite Association."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib24",
+    "doi-asserted-by": "crossref",
+    "first-page": "2633",
+    "DOI": "10.1021/cm9805929",
+    "article-title": "Tailored porous materials",
+    "volume": "11",
+    "author": "Barton",
+    "year": "1999",
+    "journal-title": "Chem. Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib25",
+    "first-page": "334",
+    "article-title": "Studies of the water adsorption on zeolites and modified mesoporous materials for seasonal storage of solar heat",
+    "volume": "76",
+    "author": "Jaenchen",
+    "year": "2004",
+    "journal-title": "Solar Energy"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib26",
+    "doi-asserted-by": "crossref",
+    "first-page": "5",
+    "DOI": "10.1016/S0140-7007(98)00048-6",
+    "article-title": "Thermodynamic based comparison of sorption systems for cooling and heat pumping",
+    "volume": "22",
+    "author": "Pons",
+    "year": "1999",
+    "journal-title": "Int. J. Refrigeration"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib27",
+    "doi-asserted-by": "crossref",
+    "first-page": "471",
+    "DOI": "10.2514/1.8075",
+    "article-title": "Review of regenerative adsorption heat pumps",
+    "volume": "19",
+    "author": "Lambert",
+    "year": "2005",
+    "journal-title": "J. Thermophysics Heat Transfer"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib28",
+    "doi-asserted-by": "crossref",
+    "first-page": "1146",
+    "DOI": "10.1021/ja00368a062",
+    "article-title": "Aluminophosphate molecular sieves: a new class of microporous crystalline inorganic solids",
+    "volume": "104",
+    "author": "Wilson",
+    "year": "1982",
+    "journal-title": "J. Am. Chem. Soc."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib29",
+    "series-title": "Advanced Zeolite Science and Application",
+    "first-page": "653",
+    "article-title": "Crystalline microporous phosphates: a family of versatile catalysts and adsorbents",
+    "volume": "vol. 85",
+    "author": "Martens",
+    "year": "1994"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib30",
+    "doi-asserted-by": "crossref",
+    "first-page": "2213",
+    "DOI": "10.1007/BF01168053",
+    "article-title": "Synthesis and adsorption properties of zeolite-like alumino-phosphates",
+    "volume": "38",
+    "author": "Vasil’eva",
+    "year": "1989",
+    "journal-title": "Russ. Chem. Bull."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib31",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1016/j.micromeso.2007.12.022",
+    "article-title": "Nanoporous materials with enhanced hydrophilicity and high water sorption capacity",
+    "volume": "114",
+    "author": "Ng",
+    "year": "2008",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib32",
+    "doi-asserted-by": "crossref",
+    "first-page": "561",
+    "DOI": "10.1016/j.crci.2004.12.007",
+    "article-title": "Adsorption isotherms of water as a tool for characterization of metal substituted aluminophosphate molecular sieves",
+    "volume": "8",
+    "author": "Kornatowski",
+    "year": "2005",
+    "journal-title": "Comptes Rendus Chim."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib33",
+    "doi-asserted-by": "crossref",
+    "first-page": "374",
+    "DOI": "10.1006/jcis.1996.0228",
+    "article-title": "Adsorption of methanol, ammonia and water on the zeolite-like aluminophosphates AlPO4-5, AlPO4-17, and AlPO4 -18",
+    "volume": "179",
+    "author": "Izmailova",
+    "year": "1996",
+    "journal-title": "J. Colloid Interface Sci."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib34",
+    "doi-asserted-by": "crossref",
+    "first-page": "129",
+    "DOI": "10.1016/S1387-1811(97)00021-8",
+    "article-title": "Sorption of water in aluminophosphate molecular sieve AlPO4-5",
+    "volume": "20",
+    "author": "Newalkar",
+    "year": "1998",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib35",
+    "doi-asserted-by": "crossref",
+    "first-page": "8254",
+    "DOI": "10.1021/j100133a023",
+    "article-title": "A combined NMR and XRD study of AFI and AEL type molecular sieves",
+    "volume": "97",
+    "author": "Peeters",
+    "year": "1993",
+    "journal-title": "J. Phys. Chem."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib36",
+    "doi-asserted-by": "crossref",
+    "first-page": "1330",
+    "DOI": "10.1252/jcej.07WE193",
+    "article-title": "The evaluation of direct cooling and heating desiccant device coated with FAM",
+    "volume": "40",
+    "author": "Shimooka",
+    "year": "2007",
+    "journal-title": "J. Chem. Engn. Jpn."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib37",
+    "doi-asserted-by": "crossref",
+    "first-page": "1351",
+    "DOI": "10.1351/pac198658101351",
+    "article-title": "Aluminophosphate molecular sieves and the periodic table",
+    "volume": "58",
+    "author": "Flanigen",
+    "year": "1986",
+    "journal-title": "Pure Appl. Chem."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib38",
+    "doi-asserted-by": "crossref",
+    "first-page": "2141",
+    "DOI": "10.1039/ft9949002141",
+    "volume": "90",
+    "author": "Kornatowski",
+    "year": "1994",
+    "journal-title": "J. Chem. Soc. Faraday. Trans."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib39",
+    "doi-asserted-by": "crossref",
+    "first-page": "705",
+    "DOI": "10.1038/nature01650",
+    "article-title": "Reticular synthesis and the design of new materials",
+    "volume": "423",
+    "author": "Yaghi",
+    "year": "2003",
+    "journal-title": "Nature"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib40",
+    "doi-asserted-by": "crossref",
+    "first-page": "2781",
+    "DOI": "10.1039/b305705b",
+    "article-title": "Engineering coordination polymers towards applications",
+    "author": "Janiak",
+    "year": "2003",
+    "journal-title": "Dalton Trans."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib41",
+    "doi-asserted-by": "crossref",
+    "first-page": "133",
+    "DOI": "10.1002/1521-3773(20020104)41:1<133::AID-ANIE133>3.0.CO;2-R",
+    "article-title": "A pillared-layer coordination polymer network displaying hysteretic sorption: [Cu2(pzdc)2(dpyg)]n (pzdc_pyrazine-2,3-dicarbo-xylate; dpyg_1,2-Di(4-pyridyl)-glycol)",
+    "volume": "41",
+    "author": "Kitaura",
+    "year": "2002",
+    "journal-title": "Angew. Chem. Int. Ed."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib42",
+    "doi-asserted-by": "crossref",
+    "first-page": "2776",
+    "DOI": "10.1021/ja808444z",
+    "article-title": "MOFs as adsorbents for low temperature heating and cooling applications",
+    "volume": "131",
+    "author": "Henninger",
+    "year": "2009",
+    "journal-title": "J. Am. Chem. Soc."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib43",
+    "doi-asserted-by": "crossref",
+    "first-page": "325",
+    "DOI": "10.1016/j.micromeso.2008.11.020",
+    "article-title": "Characterization of metal-organic frameworks by water adsorption",
+    "volume": "120",
+    "author": "Kuesgens",
+    "year": "2009",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib44",
+    "doi-asserted-by": "crossref",
+    "first-page": "7149",
+    "DOI": "10.1039/b915011k",
+    "article-title": "Elaboration and properties of hierarchically structured optical thin films of MIL-101(Cr)",
+    "author": "Demessence",
+    "year": "2009",
+    "journal-title": "Chem. Commun."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib45",
+    "doi-asserted-by": "crossref",
+    "first-page": "360",
+    "DOI": "10.1246/cl.2010.360",
+    "article-title": "Highly porous and stable coordination polymers as water sorption materials",
+    "volume": "39",
+    "author": "Akiyama",
+    "year": "2010",
+    "journal-title": "Chem. Lett."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib46",
+    "doi-asserted-by": "crossref",
+    "first-page": "1692",
+    "DOI": "10.1016/j.applthermaleng.2010.03.028",
+    "article-title": "Water adsorption characteristics of novel materials for heat transformation applications",
+    "volume": "30",
+    "author": "Henninger",
+    "year": "2010",
+    "journal-title": "Appl. Thermal Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib47",
+    "doi-asserted-by": "crossref",
+    "unstructured": "J. Ehrenmann, S.K. Henninger, C. Janiak, Water adsorption characteristics of MIL-101 for heat-transformation applications of MOFs, Eur. J. Inorg. Chem., doi:10.1002/ejic.201001156.",
+    "DOI": "10.1002/ejic.201001156"
+   },
+   {
+    "issue": "1–2",
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib48",
+    "doi-asserted-by": "crossref",
+    "first-page": "243",
+    "DOI": "10.1016/j.micromeso.2009.09.023",
+    "article-title": "Synthesis and water sorption properties of a new composite “CaCl2 confined to SBA-15 pores”",
+    "volume": "129",
+    "author": "Ponomarenko",
+    "year": "2010",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib49",
+    "series-title": "Separation Process Technology",
+    "author": "Humphrey",
+    "year": "1997"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib50",
+    "doi-asserted-by": "crossref",
+    "first-page": "383",
+    "DOI": "10.1016/0890-4332(88)90042-7",
+    "article-title": "Effect of operating temperatures on the coefficient of performance of active carbon–methanol systems",
+    "volume": "8",
+    "author": "Douss",
+    "year": "1988",
+    "journal-title": "Heat Recovery Syst. CHP"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib51",
+    "doi-asserted-by": "crossref",
+    "first-page": "2632",
+    "DOI": "10.1021/ie950638x",
+    "article-title": "Influence of microporous characteristics of activated carbons on the performance of an adsorption cycle for refrigeration",
+    "volume": "35",
+    "author": "Follin",
+    "year": "1996",
+    "journal-title": "Ind. Eng. Chem. Res."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib52",
+    "doi-asserted-by": "crossref",
+    "first-page": "1212",
+    "DOI": "10.1016/j.ijrefrig.2009.01.008",
+    "article-title": "Carbon–ammonia pairs for adsorption refrigeration applications: ice making, air conditioning and heat pumping",
+    "volume": "32",
+    "author": "Tamainot-Telto",
+    "year": "2009",
+    "journal-title": "Int. J. Refrig."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib53",
+    "doi-asserted-by": "crossref",
+    "first-page": "311",
+    "DOI": "10.1007/BF00879546",
+    "article-title": "NaX, carbon fibre and CaCl2 ammonia reactors for heat pumps and refrigerators",
+    "volume": "2",
+    "author": "Vasiliev",
+    "year": "1996",
+    "journal-title": "Adsorption"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib54",
+    "first-page": "595",
+    "article-title": "Multisalt-carbon chemical cooler for space applications",
+    "volume": "72",
+    "author": "Vasiliev",
+    "year": "1998",
+    "journal-title": "J. Eng. Phys. Thermophysics"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib55",
+    "doi-asserted-by": "crossref",
+    "first-page": "214",
+    "DOI": "10.1115/1.2888021",
+    "article-title": "Study on a new solid refrigeration pair: active carbon fiber–methanol",
+    "volume": "119",
+    "author": "Wang",
+    "year": "1997",
+    "journal-title": "J. Solar Energy Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib56",
+    "doi-asserted-by": "crossref",
+    "first-page": "305",
+    "DOI": "10.1016/j.ijrefrig.2005.04.008",
+    "article-title": "Study on adsorption refrigeration cycle utilizing activated carbon fibers. Part 1. Adsorption characteristics",
+    "volume": "29",
+    "author": "Hamamoto",
+    "year": "2006",
+    "journal-title": "Int. J. Refrigeration"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib57",
+    "doi-asserted-by": "crossref",
+    "first-page": "859",
+    "DOI": "10.1016/j.applthermaleng.2005.10.010",
+    "article-title": "Experimental investigation of activated carbon fibers/ethanol pairs for adsorption cooling system application",
+    "volume": "26",
+    "author": "El-Sharkawy",
+    "year": "2006",
+    "journal-title": "Appl. Thermal Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib58",
+    "doi-asserted-by": "crossref",
+    "first-page": "1407",
+    "DOI": "10.1016/j.ijrefrig.2008.03.012",
+    "article-title": "Experimental investigation on activated carbon–ethanol pair for solar powered adsorption cooling applications",
+    "volume": "31",
+    "author": "El-Sharkawy",
+    "year": "2008",
+    "journal-title": "Int. J. Refrigeration"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib59",
+    "first-page": "63",
+    "article-title": "Thermodynamic analysis of activated carbon–CO2 based adsorption cooling cycles",
+    "volume": "33",
+    "author": "Jribi",
+    "year": "2008",
+    "journal-title": "Proc. World Academy of Science, Eng. Technol."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib60",
+    "doi-asserted-by": "crossref",
+    "first-page": "1708",
+    "DOI": "10.1016/j.rser.2010.10.017",
+    "article-title": "The role of activated carbon fiber in adsorption cooling cycles",
+    "volume": "15",
+    "author": "Attan",
+    "year": "2011",
+    "journal-title": "Renewable Sustainable Energy Rev."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib61",
+    "series-title": "Composites “Salt in a Porous Matrix”: Synthesis, Properties, Applications",
+    "author": "Aristov",
+    "year": "2008"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib62",
+    "doi-asserted-by": "crossref",
+    "first-page": "325",
+    "DOI": "10.1007/BF02068130",
+    "article-title": "Selective water sorbents for multiple applications: 1. CaCl2 confined in mesopores of the silica gel: sorption properties",
+    "volume": "59",
+    "author": "Aristov",
+    "year": "1996",
+    "journal-title": "React. Kinet. Cat. Lett."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib63",
+    "doi-asserted-by": "crossref",
+    "first-page": "191",
+    "DOI": "10.1016/S1359-4311(01)00072-2",
+    "article-title": "A family of new working materials for solid sorption air conditioning systems",
+    "volume": "22",
+    "author": "Aristov",
+    "year": "2002",
+    "journal-title": "Appl. Therm. Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib64",
+    "doi-asserted-by": "crossref",
+    "first-page": "284",
+    "DOI": "10.1016/j.ijrefrig.2003.09.003",
+    "article-title": "Selective water sorbents for solid sorption chiller: experimental results and modeling",
+    "volume": "27",
+    "author": "Restuccia",
+    "year": "2004",
+    "journal-title": "Int. J. Refrigeration"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib65",
+    "doi-asserted-by": "crossref",
+    "first-page": "339",
+    "DOI": "10.1016/j.solener.2003.07.036",
+    "article-title": "Studies of the water adsorption on zeolites and modified mesoporous materials for seasonal storage of solar heat",
+    "volume": "76",
+    "author": "Jänchen",
+    "year": "2004",
+    "journal-title": "Solar Energy"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib66",
+    "doi-asserted-by": "crossref",
+    "first-page": "68",
+    "DOI": "10.1016/j.ijthermalsci.2007.01.003",
+    "article-title": "Theoretical comparison of the refrigerating performances of a CaCl2 impregnated composite adsorbent to those of the host silica gel",
+    "volume": "47",
+    "author": "Daou",
+    "year": "2008",
+    "journal-title": "Int. J. Thermal Sci."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib67",
+    "doi-asserted-by": "crossref",
+    "first-page": "804",
+    "DOI": "10.1016/j.ijthermalsci.2005.10.009",
+    "article-title": "Experimental study on composite silica gel supported CaCl2 sorbent for low grade heat storage",
+    "volume": "45",
+    "author": "Zhu",
+    "year": "2006",
+    "journal-title": "Int. J. Thermal Sci."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib68",
+    "doi-asserted-by": "crossref",
+    "first-page": "225",
+    "DOI": "10.1016/S0378-3820(02)00186-8",
+    "article-title": "Water sorption on composites “LiBr in a porous carbon”",
+    "volume": "79",
+    "author": "Gordeeva",
+    "year": "2002",
+    "journal-title": "Fuel Process. Technol."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib69",
+    "doi-asserted-by": "crossref",
+    "first-page": "2747",
+    "DOI": "10.1021/ie060666n",
+    "article-title": "Methanol sorbents “salt inside mesoporous silica”: the screening of salts for adsorptive air conditioning driven by low temperature heat",
+    "volume": "46",
+    "author": "Gordeeva",
+    "year": "2007",
+    "journal-title": "Ind. Engn. Chem. Res."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib70",
+    "doi-asserted-by": "crossref",
+    "first-page": "1188",
+    "DOI": "10.1016/j.applthermaleng.2010.01.035",
+    "article-title": "Novel ammonia sorbents “porous matrix modified by active salt” for adsorptive heat transformation: 3. Testing of “BaCl2/vermiculite” composite in a lab-scale adsorption chiller",
+    "volume": "30",
+    "author": "Veselovskaya",
+    "year": "2010",
+    "journal-title": "Appl. Therm. Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib71",
+    "first-page": "1307",
+    "article-title": "Sorption properties of calcium nitrate dispersed in silica gel: the effect of pore size",
+    "volume": "79",
+    "author": "Simonova",
+    "year": "2005",
+    "journal-title": "Rus. J. Phys. Chem."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib72",
+    "doi-asserted-by": "crossref",
+    "first-page": "1244",
+    "DOI": "10.1016/j.ijrefrig.2011.02.007",
+    "article-title": "Composites CaCl2/SBA-15 for adsorptive transformation of low temperature heat: pore size effect",
+    "volume": "34",
+    "author": "Glaznev",
+    "year": "2011",
+    "journal-title": "Int. J. Refrig"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib73",
+    "doi-asserted-by": "crossref",
+    "first-page": "262",
+    "DOI": "10.1016/j.micromeso.2009.06.015",
+    "article-title": "Adsorption properties of composite materials (LiCl+LiBr)/silica",
+    "volume": "126",
+    "author": "Gordeeva",
+    "year": "2009",
+    "journal-title": "Micropor. Mesopor. Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib74",
+    "doi-asserted-by": "crossref",
+    "first-page": "6994",
+    "DOI": "10.1021/ie049873i",
+    "article-title": "Effect of the Cl/Br molar ratio of a CaCl2–CaBr2 mixture used as an ammonia storage material",
+    "volume": "43",
+    "author": "Liu",
+    "year": "2004",
+    "journal-title": "Ind. Eng. Chem. Res."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib75",
+    "article-title": "Composites “binary salts in porous matrix “ for adsorption heat transformation",
+    "author": "Gordeeva",
+    "year": "2011",
+    "journal-title": "Appl. Ther. Engn"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib76",
+    "doi-asserted-by": "crossref",
+    "first-page": "675",
+    "DOI": "10.1016/j.ijrefrig.2009.01.022",
+    "article-title": "Optimal adsorbent for adsorptive heat transformers: dynamic considerations",
+    "volume": "32",
+    "author": "Aristov",
+    "year": "2009",
+    "journal-title": "Int. J. Refrig"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib77",
+    "doi-asserted-by": "crossref",
+    "first-page": "1233",
+    "DOI": "10.1002/er.1611",
+    "article-title": "Zeolite/aluminum composite adsorbents for application in adsorption refrigeration",
+    "volume": "33",
+    "author": "Bauer",
+    "year": "2009",
+    "journal-title": "Int. J. Energy Res."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib78",
+    "doi-asserted-by": "crossref",
+    "first-page": "33",
+    "DOI": "10.1007/BF01133005",
+    "article-title": "New adsorbent composite material based on zeolite 4A for adsorption heat pumps",
+    "volume": "3",
+    "author": "Pino",
+    "year": "1996",
+    "journal-title": "Adsorption"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib79",
+    "doi-asserted-by": "crossref",
+    "first-page": "619",
+    "DOI": "10.1016/S1359-4311(01)00114-4",
+    "article-title": "A zeolite-coated bed for air conditioning adsorption systems: parametric study of heat and mass transfer by dynamic simulation",
+    "volume": "22",
+    "author": "Restuccia",
+    "year": "2002",
+    "journal-title": "Appl. Therm. Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib80",
+    "doi-asserted-by": "crossref",
+    "first-page": "1514",
+    "DOI": "10.1016/j.applthermaleng.2008.07.001",
+    "article-title": "Kinetics of water adsorption in microporous aluminophosphate layers for regenerative heat exchangers",
+    "volume": "29",
+    "author": "van Heyden",
+    "year": "2008",
+    "journal-title": "Appl. Thermal Eng."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib81",
+    "doi-asserted-by": "crossref",
+    "first-page": "2190",
+    "DOI": "10.1016/j.ijheatmasstransfer.2006.10.052",
+    "article-title": "Non-isothermal adsorption kinetics of water vapor into a consolidated zeolite layer",
+    "volume": "50",
+    "author": "Dawoud",
+    "year": "2007",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib82",
+    "unstructured": "Sortech AG. Patent WO2007017015A3; 2007."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib83",
+    "doi-asserted-by": "crossref",
+    "first-page": "358",
+    "DOI": "10.1016/j.micromeso.2010.01.014",
+    "article-title": "A compact layer of alumina modified by CaCl2: the influence of composition and porous structure on water transport",
+    "volume": "131",
+    "author": "Glaznev",
+    "year": "2010",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib84",
+    "doi-asserted-by": "crossref",
+    "first-page": "131",
+    "DOI": "10.1016/0927-6513(93)80019-Q",
+    "article-title": "High-temperature stainless steel supported zeolite (MFI) membranes: preparation, module construction, and permeation experiments",
+    "volume": "1",
+    "author": "Geus",
+    "year": "1993",
+    "journal-title": "Microporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib85",
+    "doi-asserted-by": "crossref",
+    "first-page": "331",
+    "DOI": "10.1016/S1387-1811(99)00128-6",
+    "article-title": "Preparation of zeolite coatings by direct heating of the substrates",
+    "volume": "32",
+    "author": "Erdem-Senatalar",
+    "year": "1999",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib86",
+    "doi-asserted-by": "crossref",
+    "first-page": "221",
+    "DOI": "10.1016/j.micromeso.2004.06.024",
+    "article-title": "Synthesis of thick zeolite 4A coatings on stainless steel",
+    "volume": "74",
+    "author": "Bonaccorsi",
+    "year": "2004",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib87",
+    "doi-asserted-by": "crossref",
+    "first-page": "7",
+    "DOI": "10.1016/j.micromeso.2005.10.045",
+    "article-title": "Zeolite coated cooper foams for heat pumping applications",
+    "volume": "91",
+    "author": "Bonaccorsi",
+    "year": "2006",
+    "journal-title": "Microporous Mesoporous Mater."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib88",
+    "doi-asserted-by": "crossref",
+    "first-page": "209",
+    "DOI": "10.1016/j.cej.2004.04.001",
+    "article-title": "Estimation of the effective diffusion coefficients in open zeolite coatings",
+    "volume": "102",
+    "author": "Tatlier",
+    "year": "2004",
+    "journal-title": "Chem. Eng. J."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib89",
+    "unstructured": "G. Fueldner, Boost in power density of adsorbers by zeolite-coated metal fibers, In: Proc. 3rd Conference on Solar Air Conditioning, Sept. 30–Oct. 2, 2009, Palermo, Italy."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib90",
+    "unstructured": "R. Lang, M. Roth, M. Stricker, Development of a modular zeolite-water heat pump, In: Proc. Int. Sorption Heat Pump Conf. ISHPC 99, Munich, Germany, March 24–26 (1999), pp. 611–618."
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib91",
+    "doi-asserted-by": "crossref",
+    "first-page": "4966",
+    "DOI": "10.1016/j.ijheatmasstransfer.2007.10.042",
+    "article-title": "A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: experiment",
+    "volume": "51",
+    "author": "Aristov",
+    "year": "2008",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.applthermaleng.2011.09.003_bib92",
+    "doi-asserted-by": "crossref",
+    "first-page": "1893",
+    "DOI": "10.1016/j.ijheatmasstransfer.2009.12.069",
+    "article-title": "The effect of cycle boundary conditions and adsorbent grain size on dynamics of adsorption chillers",
+    "volume": "53",
+    "author": "Glaznev",
+    "year": "2010",
+    "journal-title": "Int. J. Heat Mass Transfer"
+   }
+  ],
+  "container-title": [
+   "Applied Thermal Engineering"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1359431111004832?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S1359431111004832?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2018,
+     11,
+     30
+    ]
+   ],
+   "date-time": "2018-11-30T00:29:19Z",
+   "timestamp": 1543537759000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S1359431111004832"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2013,
+     2
+    ]
+   ]
+  },
+  "references-count": 92,
+  "journal-issue": {
+   "issue": "2",
+   "published-print": {
+    "date-parts": [
+     [
+      2013,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "S1359431111004832"
+  ],
+  "URL": "https://doi.org/10.1016/j.applthermaleng.2011.09.003",
+  "relation": {},
+  "ISSN": [
+   "1359-4311"
+  ],
+  "issn-type": [
+   {
+    "value": "1359-4311",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2013,
+     2
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Challenging offers of material science for adsorption heat transformation: A review",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Applied Thermal Engineering",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.applthermaleng.2011.09.003",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "Copyright © 2011 Elsevier Ltd. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ },
+ "Sapienza2014Dynamic": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     10
+    ]
+   ],
+   "date-time": "2026-07-10T00:19:28Z",
+   "timestamp": 1783642768411,
+   "version": "3.55.0"
+  },
+  "reference-count": 25,
+  "publisher": "Elsevier BV",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2014,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2014-01-01T00:00:00Z",
+     "timestamp": 1388534400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   },
+   {
+    "start": {
+     "date-parts": [
+      [
+       2014,
+       1,
+       1
+      ]
+     ],
+     "date-time": "2014-01-01T00:00:00Z",
+     "timestamp": 1388534400000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/legal/tdmrep-license"
+   }
+  ],
+  "content-domain": {
+   "domain": [
+    "elsevier.com",
+    "sciencedirect.com"
+   ],
+   "crossmark-restriction": true
+  },
+  "short-container-title": [
+   "Applied Energy"
+  ],
+  "published-print": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.apenergy.2013.09.005",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2013,
+     9,
+     27
+    ]
+   ],
+   "date-time": "2013-09-27T10:43:12Z",
+   "timestamp": 1380278592000
+  },
+  "page": "1244-1251",
+  "update-policy": "https://doi.org/10.1016/elsevier_cm_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 67,
+  "special_numbering": "C",
+  "title": [
+   "Dynamic study of adsorbers by a new gravimetric version of the Large Temperature Jump method"
+  ],
+  "prefix": "10.1016",
+  "volume": "113",
+  "author": [
+   {
+    "given": "Alessio",
+    "family": "Sapienza",
+    "sequence": "first",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Salvatore",
+    "family": "Santamaria",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Andrea",
+    "family": "Frazzica",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Angelo",
+    "family": "Freni",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yuri I.",
+    "family": "Aristov",
+    "sequence": "additional",
+    "affiliation": [],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "78",
+  "reference": [
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0005",
+    "doi-asserted-by": "crossref",
+    "first-page": "554",
+    "DOI": "10.1016/j.apenergy.2012.11.042",
+    "article-title": "An overview of developments in adsorption refrigeration systems towards a sustainable way of cooling",
+    "volume": "104",
+    "author": "Choudhury",
+    "year": "2013",
+    "journal-title": "Appl Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0010",
+    "doi-asserted-by": "crossref",
+    "first-page": "958",
+    "DOI": "10.1016/j.apenergy.2008.09.016",
+    "article-title": "Theoretical research of a silica gel–water adsorption chiller in a micro combined cooling, heating and power (CCHP) system",
+    "volume": "86",
+    "author": "Li",
+    "year": "2009",
+    "journal-title": "Appl Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0015",
+    "doi-asserted-by": "crossref",
+    "first-page": "297",
+    "DOI": "10.1016/j.apenergy.2007.07.016",
+    "article-title": "Design and performance of a solar-powered air-conditioning system in a green building",
+    "volume": "85",
+    "author": "Zhai",
+    "year": "2008",
+    "journal-title": "Appl Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0020",
+    "doi-asserted-by": "crossref",
+    "first-page": "2673",
+    "DOI": "10.1016/j.apenergy.2010.03.022",
+    "article-title": "Study on a compact silica gel–water adsorption chiller without vacuum valves: design and experimental study",
+    "volume": "87",
+    "author": "Chen",
+    "year": "2010",
+    "journal-title": "Appl Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0025",
+    "doi-asserted-by": "crossref",
+    "first-page": "1610",
+    "DOI": "10.1016/j.applthermaleng.2011.09.003",
+    "article-title": "Challenging offers of material science for adsorption heat transformation: a review",
+    "volume": "50",
+    "author": "Aristov",
+    "year": "2013",
+    "journal-title": "Appl Therm Eng"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0030",
+    "doi-asserted-by": "crossref",
+    "first-page": "675",
+    "DOI": "10.1016/j.ijrefrig.2009.01.022",
+    "article-title": "Optimal adsorbent for adsorptive heat transformers: dynamic considerations",
+    "volume": "32",
+    "author": "Aristov",
+    "year": "2009",
+    "journal-title": "Int J Refrig"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0035",
+    "doi-asserted-by": "crossref",
+    "first-page": "52",
+    "DOI": "10.1252/jcej.17.52",
+    "article-title": "Fundamental study on solar powered adsorption cooling system",
+    "volume": "17",
+    "author": "Sakoda",
+    "year": "1984",
+    "journal-title": "J Chem Eng Jpn"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0040",
+    "doi-asserted-by": "crossref",
+    "first-page": "65",
+    "DOI": "10.1016/j.micromeso.2006.06.008",
+    "article-title": "Kinetics of water adsorption on silica Fuji Davison RD",
+    "volume": "96",
+    "author": "Aristov",
+    "year": "2006",
+    "journal-title": "Microporous Mesoporous Mater"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0045",
+    "series-title": "Mathematics of diffusion",
+    "author": "Crank",
+    "year": "1975"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0050",
+    "unstructured": "Strauss R, Schallenberg K, Knocke KF. Measurement of the kinetics of water vapor adsorption into solid zeolite layers. In: Proc int symp solid sorption refrigeration, Paris; November 18–21, 1992. p. 227–31."
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0055",
+    "doi-asserted-by": "crossref",
+    "first-page": "273",
+    "DOI": "10.1016/S0017-9310(02)00288-0",
+    "article-title": "Experimental study on the kinetics of water vapor sorption on selective water sorbents, silica gel and alumina under typical operating conditions of sorption heat pumps",
+    "volume": "46",
+    "author": "Dawoud",
+    "year": "2003",
+    "journal-title": "Int J Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0060",
+    "doi-asserted-by": "crossref",
+    "first-page": "1514",
+    "DOI": "10.1016/j.applthermaleng.2008.07.001",
+    "article-title": "Kinetics of water adsorption in microporous aluminophosphate layers for regenerative heat exchangers",
+    "volume": "29",
+    "author": "van Heyden",
+    "year": "2009",
+    "journal-title": "Appl Therm Eng"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0065",
+    "doi-asserted-by": "crossref",
+    "first-page": "5872",
+    "DOI": "10.1016/j.ijheatmasstransfer.2008.01.037",
+    "article-title": "Dynamics of water sorption on a single adsorbent grain caused by a large pressure jump: modeling of coupled heat and mass transfer",
+    "volume": "51",
+    "author": "Okunev",
+    "year": "2008",
+    "journal-title": "Int J Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0070",
+    "doi-asserted-by": "crossref",
+    "first-page": "4966",
+    "DOI": "10.1016/j.ijheatmasstransfer.2007.10.042",
+    "article-title": "A new methodology of studying the dynamics of water sorption/desorption under real operating conditions of adsorption heat pumps: experiment",
+    "volume": "51",
+    "author": "Aristov",
+    "year": "2008",
+    "journal-title": "Int J Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0075",
+    "doi-asserted-by": "crossref",
+    "first-page": "1298",
+    "DOI": "10.1252/jcej.07WE163",
+    "article-title": "On the effect of grain size on the kinetics of water vapor adsorption and desorption into/from loose pellets of FAM-Z02 under a typical operating condition of adsorption heat pumps",
+    "volume": "40",
+    "author": "Dawoud",
+    "year": "2007",
+    "journal-title": "J Chem Eng Jpn"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0080",
+    "doi-asserted-by": "crossref",
+    "first-page": "1893",
+    "DOI": "10.1016/j.ijheatmasstransfer.2009.12.069",
+    "article-title": "The effect of cycle boundary conditions and adsorbent grain size on the water sorption dynamics in adsorption chillers",
+    "volume": "53",
+    "author": "Glaznev",
+    "year": "2010",
+    "journal-title": "Int J Heat Mass Transfer"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0085",
+    "doi-asserted-by": "crossref",
+    "first-page": "924",
+    "DOI": "10.1080/01457631003604335",
+    "article-title": "Effect of residual gas on water adsorption dynamics under typical conditions of an adsorptive chiller",
+    "volume": "31",
+    "author": "Glaznev",
+    "year": "2010",
+    "journal-title": "Heat Transfer Eng J"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0090",
+    "doi-asserted-by": "crossref",
+    "DOI": "10.1016/j.applthermaleng.2013.04.051",
+    "article-title": "Experimental and numerical study of adsorptive chiller dynamics: a loose grains configuration",
+    "author": "Aristov",
+    "year": "2013",
+    "journal-title": "Appl Therm Eng"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0095",
+    "doi-asserted-by": "crossref",
+    "first-page": "525",
+    "DOI": "10.1016/j.ijrefrig.2010.07.019",
+    "article-title": "Reallocation of adsorption and desorption times for optimisation of cooling cycles",
+    "volume": "35",
+    "author": "Aristov",
+    "year": "2012",
+    "journal-title": "Int J Refrig"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0100",
+    "doi-asserted-by": "crossref",
+    "first-page": "484",
+    "DOI": "10.1016/j.energy.2012.08.001",
+    "article-title": "Optimization of adsorption dynamics in adsorptive chillers: loose grains configuration",
+    "volume": "46",
+    "author": "Aristov",
+    "year": "2012",
+    "journal-title": "Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0105",
+    "doi-asserted-by": "crossref",
+    "first-page": "1273",
+    "DOI": "10.1016/j.energy.2010.11.016",
+    "article-title": "Composite sorbent of methanol “LiCl in mesoporous silica gel” for adsorption cooling: dynamic optimization",
+    "volume": "36",
+    "author": "Gordeeva",
+    "year": "2011",
+    "journal-title": "Energy"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0110",
+    "doi-asserted-by": "crossref",
+    "first-page": "1188",
+    "DOI": "10.1016/j.applthermaleng.2010.01.035",
+    "article-title": "Novel ammonia sorbents “porous matrix modified by active salt” for adsorptive heat transformation: 3. Testing of “BaCl2/vermiculite” composite in the lab-scale adsorption chiller",
+    "volume": "30",
+    "author": "Veselovskaya",
+    "year": "2010",
+    "journal-title": "Appl Therm Eng"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0115",
+    "series-title": "Diffusion in zeolites and other microporous solids",
+    "author": "Karger",
+    "year": "1992"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0120",
+    "doi-asserted-by": "crossref",
+    "first-page": "2359",
+    "DOI": "10.1016/j.applthermaleng.2004.02.014",
+    "article-title": "Numerical modeling of combined heat and mass transfer in the adsorbent bed of a zeolite/water cooling system",
+    "volume": "24",
+    "author": "Leong",
+    "year": "2004",
+    "journal-title": "Appl Therm Eng"
+   },
+   {
+    "key": "10.1016/j.apenergy.2013.09.005_b0125",
+    "doi-asserted-by": "crossref",
+    "first-page": "581",
+    "DOI": "10.1016/j.ijrefrig.2011.05.013",
+    "article-title": "Numerical simulation of heat and mass transfer in adsorbent beds with annular fins",
+    "volume": "35",
+    "author": "Niazmand",
+    "year": "2012",
+    "journal-title": "Int J Refrig"
+   }
+  ],
+  "container-title": [
+   "Applied Energy"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0306261913007423?httpAccept=text/xml",
+    "content-type": "text/xml",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   },
+   {
+    "URL": "https://api.elsevier.com/content/article/PII:S0306261913007423?httpAccept=text/plain",
+    "content-type": "text/plain",
+    "content-version": "vor",
+    "intended-application": "text-mining"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     5
+    ]
+   ],
+   "date-time": "2025-10-05T10:58:41Z",
+   "timestamp": 1759661921000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0306261913007423"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "references-count": 25,
+  "alternative-id": [
+   "S0306261913007423"
+  ],
+  "URL": "https://doi.org/10.1016/j.apenergy.2013.09.005",
+  "relation": {},
+  "ISSN": [
+   "0306-2619"
+  ],
+  "issn-type": [
+   {
+    "value": "0306-2619",
+    "type": "print"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2014,
+     1
+    ]
+   ]
+  },
+  "assertion": [
+   {
+    "value": "Elsevier",
+    "name": "publisher",
+    "label": "This article is maintained by"
+   },
+   {
+    "value": "Dynamic study of adsorbers by a new gravimetric version of the Large Temperature Jump method",
+    "name": "articletitle",
+    "label": "Article Title"
+   },
+   {
+    "value": "Applied Energy",
+    "name": "journaltitle",
+    "label": "Journal Title"
+   },
+   {
+    "value": "https://doi.org/10.1016/j.apenergy.2013.09.005",
+    "name": "articlelink",
+    "label": "CrossRef DOI link to publisher maintained version"
+   },
+   {
+    "value": "article",
+    "name": "content_type",
+    "label": "Content Type"
+   },
+   {
+    "value": "Copyright © 2013 Elsevier Ltd. All rights reserved.",
+    "name": "copyright",
+    "label": "Copyright"
+   }
+  ]
+ }
+}

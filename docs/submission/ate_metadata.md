@@ -12,12 +12,12 @@
 - CRediT: Batayhi: Conceptualization, Methodology, Software, Formal analysis, Data curation, Visualization, Writing -
   original draft, Writing - review & editing.
 - Article type: Research Paper (full-length article)
-- Title (117 characters): No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test
+- Title (127 characters; changed 2026-12-13 to name the application, from the review of the rewrite): Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters
 - Keywords (six): water sorption kinetics; metal-organic frameworks; linear driving force; adsorption heat pump;
   atmospheric water harvesting; pre-registration
 - Highlights: highlights.txt / highlights.pdf (5 bullets, each at most 85 characters, checked by package_ate.py)
 - Graphical abstract: graphical_abstract.tif (optional at Elsevier journals)
-- Data availability: https://github.com/abdulhamidbatayhi123/ai-harvester-cycles, archived at Zenodo (version 1.1.1,
-  doi:10.5281/zenodo.25151961); measurement data of Bezrukov et al. at Zenodo (doi:10.5281/zenodo.6631711, CC BY 4.0)
+- Data availability: https://github.com/abdulhamidbatayhi123/ai-harvester-cycles, archived at Zenodo (version 1.2.0,
+  doi:10.5281/zenodo.25153128); measurement data of Bezrukov et al. at Zenodo (doi:10.5281/zenodo.6631711, CC BY 4.0)
 - Open access: not funded (no TÜBİTAK agreement with Elsevier); choose the subscription route, which is free.
 - Suggested reviewers: entered on the submission form.
