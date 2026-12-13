@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "source": "api.datacite.org/dois/<doi>",
  "records": {
   "Bezrukov2023Data": {
@@ -60,7 +60,7 @@
    ]
   },
   "Batayhi2026Archive": {
-   "doi": "10.5281/zenodo.25105423",
+   "doi": "10.5281/zenodo.25151961",
    "creators": [
     {
      "family": "Batayhi",
@@ -71,10 +71,11 @@
    "title": "Code, results and pre-registration for: No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test",
    "publisher": "Zenodo",
    "year": 2026,
-   "version": "v1.1.0",
+   "version": "v1.1.1",
    "rights": [
     "mit"
-   ]
+   ],
+   "source": "Zenodo draft API (not yet published)"
   }
  }
 }

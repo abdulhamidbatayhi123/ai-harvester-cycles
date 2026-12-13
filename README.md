@@ -3,7 +3,7 @@
 Code, pre-registration, harness records and every results file of the paper
 
 **No detectable prediction of water-sorption rate constants from isotherm step position: a pre-registered held-out test**
-(Abdulhamid Batayhi and Hasan Cankurt, Yildiz Technical University; manuscript in `paper/tex/`).
+(Abdulhamid Batayhi, Yildiz Technical University; manuscript in `paper/tex/`).
 
 The paper tests, on the open dynamic vapor sorption archive of Bezrukov et al. (Zenodo
 [10.5281/zenodo.6631711](https://doi.org/10.5281/zenodo.6631711), CC BY 4.0; seven MOFs and a silica gel), whether an
@@ -12,7 +12,7 @@ by the other sorbents. The protocol was frozen before any confirmatory fit (git 
 84d8e8c; hashes in `FREEZE_MANIFEST.json`; the history was filtered once before publication, see below). Result:
 falsified under both dry-mass rules (`results/final_verdict.json`).
 
-Archived at Zenodo: version 1.1.0, [10.5281/zenodo.25105423](https://doi.org/10.5281/zenodo.25105423) (all versions:
+Archived at Zenodo: version 1.1.1, [10.5281/zenodo.25151961](https://doi.org/10.5281/zenodo.25151961) (all versions:
 [10.5281/zenodo.24148228](https://doi.org/10.5281/zenodo.24148228)). To cite the code and results, see `CITATION.cff`.
 
 ## Where things are

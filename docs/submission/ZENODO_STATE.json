@@ -1,66 +1,71 @@
 {
- "id": "25105423",
- "created": "2026-12-11 23:51:57",
+ "id": "25151961",
+ "created": "2026-12-13 14:14:27",
  "previous": {
-  "id": "24448988",
-  "created": "2026-11-22 23:49:37",
+  "id": "25105423",
+  "created": "2026-12-11 23:51:57",
   "previous": {
-   "id": "24275720",
-   "created": "2026-11-16 12:29:52",
+   "id": "24448988",
+   "created": "2026-11-22 23:49:37",
    "previous": {
-    "id": "24260908",
-    "created": "2026-11-15 23:48:24",
+    "id": "24275720",
+    "created": "2026-11-16 12:29:52",
     "previous": {
-     "id": "24243541",
-     "created": "2026-11-15 12:53:21",
+     "id": "24260908",
+     "created": "2026-11-15 23:48:24",
      "previous": {
-      "id": "24148229",
-      "created": "2026-11-12 02:49:16",
-      "doi": "10.5281/zenodo.24148229",
-      "file": {
-       "name": "ai-harvester-cycles-v1.0.0.zip",
-       "md5": "fd74d1ec7e4dbba13aafef54544a1cc8",
-       "bytes": 10814706
+      "id": "24243541",
+      "created": "2026-11-15 12:53:21",
+      "previous": {
+       "id": "24148229",
+       "created": "2026-11-12 02:49:16",
+       "doi": "10.5281/zenodo.24148229",
+       "file": {
+        "name": "ai-harvester-cycles-v1.0.0.zip",
+        "md5": "fd74d1ec7e4dbba13aafef54544a1cc8",
+        "bytes": 10814706
+       },
+       "published": "2026-11-12 19:18:42"
       },
-      "published": "2026-11-12 19:18:42"
+      "doi": "10.5281/zenodo.24243541",
+      "file": {
+       "name": "ai-harvester-cycles-v1.0.1.zip",
+       "md5": "c47ee633862c2b62e2a8db56c02aadc7",
+       "bytes": 10818118
+      },
+      "published": "2026-11-15 12:57:59"
      },
-     "doi": "10.5281/zenodo.24243541",
+     "doi": "10.5281/zenodo.24260908",
      "file": {
-      "name": "ai-harvester-cycles-v1.0.1.zip",
-      "md5": "c47ee633862c2b62e2a8db56c02aadc7",
-      "bytes": 10818118
+      "name": "ai-harvester-cycles-v1.0.2.zip",
+      "md5": "8077ffe5125bf8ffe83ccd836babe662",
+      "bytes": 10912957
      },
-     "published": "2026-11-15 12:57:59"
+     "published": "2026-11-16 02:32:37"
     },
-    "doi": "10.5281/zenodo.24260908",
+    "doi": "10.5281/zenodo.24275720",
     "file": {
-     "name": "ai-harvester-cycles-v1.0.2.zip",
-     "md5": "8077ffe5125bf8ffe83ccd836babe662",
-     "bytes": 10912957
+     "name": "ai-harvester-cycles-v1.0.3.zip",
+     "md5": "554f2f5272c7cccb636fc46349d63c68",
+     "bytes": 10944232
     },
-    "published": "2026-11-16 02:32:37"
+    "published": "2026-11-16 12:48:30"
    },
-   "doi": "10.5281/zenodo.24275720",
+   "doi": "10.5281/zenodo.24448988",
    "file": {
-    "name": "ai-harvester-cycles-v1.0.3.zip",
-    "md5": "554f2f5272c7cccb636fc46349d63c68",
-    "bytes": 10944232
+    "name": "ai-harvester-cycles-v1.0.4.zip",
+    "md5": "d1e0dd876cbba66020f49c50405f7cda",
+    "bytes": 10945120
    },
-   "published": "2026-11-16 12:48:30"
+   "published": "2026-11-23 00:27:34"
   },
-  "doi": "10.5281/zenodo.24448988",
+  "doi": "10.5281/zenodo.25105423",
   "file": {
-   "name": "ai-harvester-cycles-v1.0.4.zip",
-   "md5": "d1e0dd876cbba66020f49c50405f7cda",
-   "bytes": 10945120
+   "name": "ai-harvester-cycles-v1.1.0.zip",
+   "md5": "840a45988dce40bbcb6895c0b81855ef",
+   "bytes": 10950685
   },
-  "published": "2026-11-23 00:27:34"
+  "published": "2026-12-11 23:59:54"
  },
- "doi": "10.5281/zenodo.25105423",
- "file": {
-  "name": "ai-harvester-cycles-v1.1.0.zip",
-  "md5": "840a45988dce40bbcb6895c0b81855ef",
-  "bytes": 10950685
- },
- "published": "2026-12-11 23:59:54"
+ "doi": "10.5281/zenodo.25151961"
 }

@@ -43,7 +43,7 @@ DESC = ("<p>Archive of the repository github.com/abdulhamidbatayhi123/ai-harvest
         "to new commit hashes.</p>")
 
 
-VERSION = "v1.1.0"   # v1.1.0 = retarget to Applied Thermal Engineering after the AIChE J. desk decision (2026-12-06); v1.0.0 = record 24148229 (2026-11-12); v1.0.1 = 24243541 (2026-11-15); v1.0.2 = 24260908 (2026-11-16); v1.0.3 = 24275720, final-lens review (2026-11-16); v1.0.4 = supervisor added as corresponding author (2026-11-22)
+VERSION = "v1.1.1"   # v1.1.1 = sole-author byline (user decision 2026-12-13); v1.1.0 = 25105423; v1.1.0 = retarget to Applied Thermal Engineering after the AIChE J. desk decision (2026-12-06); v1.0.0 = record 24148229 (2026-11-12); v1.0.1 = 24243541 (2026-11-15); v1.0.2 = 24260908 (2026-11-16); v1.0.3 = 24275720, final-lens review (2026-11-16); v1.0.4 = supervisor added as corresponding author (2026-11-22)
 KEYWORDS = ["metal-organic frameworks", "water sorption kinetics", "linear driving force", "dynamic vapour sorption",
             "atmospheric water harvesting", "held-out validation", "pre-registration", "grey-box machine learning"]
 
