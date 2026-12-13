@@ -326,6 +326,7 @@ def cite_order(body):
     return order
 
 
+DATASET_KEYS = {"Bezrukov2023Data", "Batayhi2026Archive"}   # ATE guide for authors, read 2026-12-13
 REF_STYLE = "source"   # journal not chosen yet (hub task T7): keep the refs_master.json strings
 
 
@@ -340,7 +341,8 @@ def write_bib(order, master, path, title):
         return
     lines = [BS + "renewcommand" + BS + "refname{" + title + "}", BS + "begin{thebibliography}{99}"]
     for k in order:
-        lines.append(BS + "bibitem{" + k + "} " + (master[k] if REF_STYLE == "source" else to_journal_style(k, master[k])))
+        tag = "[dataset] " if k in DATASET_KEYS else ""   # Elsevier guide for authors: tag data references
+        lines.append(BS + "bibitem{" + k + "} " + tag + (master[k] if REF_STYLE == "source" else to_journal_style(k, master[k])))
     lines.append(BS + "end{thebibliography}")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("% written by build_ms.py from refs_master.json (order of first citation); do not edit\n")
