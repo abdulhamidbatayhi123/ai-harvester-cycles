@@ -156,7 +156,17 @@ def main():
             keep.append(re.sub(r",\s*note\s*=\s*\{Verification status[^}]*\}", "", e.strip()))
     got = {re.match(r"@\w+\{([^,]+),", e).group(1) for e in keep}
     assert got == used, f"missing in bib: {sorted(used - got)}"
-    open(os.path.join(OUT, "refs.bib"), "w", encoding="utf-8", newline="\n").write("\n\n".join(keep) + "\n")
+    bibtxt = "\n\n".join(keep) + "\n"
+    # the journal compiles the source with pdfLaTeX: ASCII-only bibliography (LaTeX accents, dashes)
+    acc = {"\u00e1": "{\\'a}", "\u00e4": '{\\"a}', "\u00e6": "{\\ae}", "\u00e9": "{\\'e}", "\u00eb": '{\\"e}',
+           "\u00ed": "{\\'i}", "\u00f3": "{\\'o}", "\u00f6": '{\\"o}', "\u00fa": "{\\'u}", "\u00fc": '{\\"u}',
+           "\u0159": "{\\v{r}}", "\u2010": "-", "\u2013": "--", "\u2014": "---", "\u2019": "'",
+           "\u2122": "{\\texttrademark}"}
+    for k, v in acc.items():
+        bibtxt = bibtxt.replace(k, v)
+    left = sorted({hex(ord(c)) for c in bibtxt if ord(c) > 127})
+    assert not left, f"non-ASCII left in refs.bib: {left}"
+    open(os.path.join(OUT, "refs.bib"), "w", encoding="utf-8", newline="\n").write(bibtxt)
 
     # --- files -------------------------------------------------------------------------------------------------
     shutil.copy2(os.path.join(tpl, "sn-jnl.cls"), OUT)
@@ -183,14 +193,14 @@ def main():
 
     # --- compile -----------------------------------------------------------------------------------------------
     for d, f in ((OUT, "main.tex"), (sidir, "si.tex")):
-        r = subprocess.run([tectonic, "-X", "compile", f], cwd=d, capture_output=True, text=True, encoding="utf-8",
+        r = subprocess.run([tectonic, "-X", "compile", "--keep-intermediates", f], cwd=d, capture_output=True, text=True, encoding="utf-8",
                            errors="replace")
         open(os.path.join(d, f[:-4] + ".tectonic.log"), "w", encoding="utf-8").write(r.stdout + r.stderr)
         assert r.returncode == 0, f"{f}: tectonic failed, see {f[:-4]}.tectonic.log"
     shutil.move(os.path.join(sidir, "si.pdf"), os.path.join(OUT, "ESM_1.pdf"))
     shutil.rmtree(sidir)
 
-    src_files = ["main.tex", "ms_macros.tex", "refs.bib", "sn-jnl.cls", "sn-basic.bst"] + \
+    src_files = ["main.tex", "ms_macros.tex", "refs.bib", "main.bbl", "sn-jnl.cls", "sn-basic.bst"] + \
         sorted(f for f in os.listdir(OUT) if f.startswith("tab_")) + [f"Fig{i}.pdf" for i in range(1, 8)]
     with zipfile.ZipFile(os.path.join(OUT, "source.zip"), "w", zipfile.ZIP_DEFLATED) as z:
         for f in src_files:
