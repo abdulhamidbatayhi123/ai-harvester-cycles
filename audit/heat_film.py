@@ -90,7 +90,7 @@ def main():
                 keys.append((g["sorbent"], g["temp"], d))
                 jobs.append((g["temp"], d, g["rh"][q], g["w"][q], g["m"][q], g["ads"].w, g["ads"].rh, DT_MIN))
     print("groups", len(jobs), "build s", round(time.time() - t0), flush=True)
-    with ProcessPoolExecutor(3) as ex:
+    with ProcessPoolExecutor(int(os.environ.get("HEAT_WORKERS", "3"))) as ex:
         res = list(ex.map(job, jobs))
     M = dict(zip(keys, res))                                        # median E per (sorbent,T,dir): (a, C)
     os.makedirs(os.path.join(ROOT, "results", "heat"), exist_ok=True)
