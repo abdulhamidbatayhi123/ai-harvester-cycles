@@ -10,3 +10,8 @@ a > 0 in every fold (0.125 to 0.25). By the plan's rule (test 1 or 3 failing) th
 stated. Test 3 passed, so a term of this form carries the temperature dependence better than isothermal diffusion,
 but the model is worse than B0 in 6 of 8 folds. Any refined model on these data is exploratory.
 Only change to the script after the plan commit: the number of workers is read from the environment.
+
+**Correction to the plan's last sentence.** The plan says no sample temperature was recorded. The exports do hold a
+column "Sorption Temp. [celsius]". Over 148 runs its median total range is 0.2 C, also while the preheater is at 80 to
+100 C, and it does not move with humidity steps. It therefore does not follow the sample, and it can neither support
+nor exclude self-heating.
