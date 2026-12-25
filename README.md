@@ -1,5 +1,15 @@
 # ai-harvester-cycles
 
+> **Note on the source paper (added after v1.2.0).** Bezrukov et al. ([2023](https://doi.org/10.1016/j.xcrp.2023.101252))
+> already state that, for thin powder layers in their instrument, uptake is limited by diffusion of water vapor through
+> the gas to the bed surface, and that the kinetic coefficient is therefore independent of the material. They also report
+> how the rate changes with sample mass, gas flow and particle size. On their explanation, no dependence of the rate constant
+> on the isotherm is expected. The manuscript archived here (v1.2.0) does not say this clearly: its Discussion suggests
+> that the shared constant may describe the instrument more than the sorbent without crediting the idea to them, and it
+> calls the flow runs an open test although they had already reported them. The result in this repository is best read as a
+> held-out check that agrees with their statement, not as a new finding about the cause. A later test of a self-heating
+> term, which did not meet its own criteria, is in `docs/heat/`.
+
 Code, pre-registration, harness records and every results file of the paper
 
 **Isotherm step position does not detectably predict water-sorption rate constants for adsorption heat pumps and water harvesters**
